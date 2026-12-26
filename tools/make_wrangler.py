@@ -98,7 +98,7 @@ for s in(1,-1):
     P=[];n=22
     for r,o in((LR+.002,.004),(LR*.8,.020),(LR*.5,.030),(LR*.15,.034)):P+=[(GX-.016+o,s*LY+math.cos(a)*r,LZ+math.sin(a)*r) for a in L(0,TAU,n+1)[:-1]]
     shell(P,[(k*n+j,k*n+(j+1)%n,(k+1)*n+(j+1)%n,(k+1)*n+j) for k in range(3) for j in range(n)]+[tuple(range(3*n,4*n))],'Lens','body',50,ref=lambda c:Vector((1,c.y,c.z)))
-word('Jeep',.058,'Black',Matrix.Translation((GX+.0005,0,1.078))@Matrix.Rotation(-.035,4,'Y')@FR,.003,'body',4)
+word('Jeep',.058,'Decal',Matrix.Translation((GX+.0005,0,1.078))@Matrix.Rotation(-.035,4,'Y')@FR,.003,'body',4)
 # ---- flat black fender flares ----
 def flare(P,y0,y1,both=True):
     # P: the outline seen from the side; the section goes out, rounds over and turns down
@@ -166,7 +166,7 @@ for s in(1,-1):
     box(.475,s*.815,1.215,.055,.14,.040,'Black',bevel=.014,seg=3);box(.500,s*.925,1.305,.085,.175,.215,'Black',bevel=.032,seg=4);box(.452,s*.925,1.308,.010,.140,.170,'Chrome',bevel=.004)
 # badges on the sides
 for s in(1,-1):
-    word('Jeep',.085,'Ink',Matrix.Translation((.715,s*.7535,1.115))@(SD if s>0 else SR),.0015,'body',4)
+    word('Jeep',.085,'Decal',Matrix.Translation((.715,s*.7535,1.115))@(SD if s>0 else SR),.0015,'body',4)
     spin([(0,.003),(.026,.003),(.028,0)],'Steel','body',20,c=(.735,s*.752,.955)) if s>0 else None
 # fuel cap (left)
 spin([(0,.002),(.070,.002),(.076,.012),(.092,.012),(.096,.0)],'Black','body',28,c=(-1.655,.802,1.075));spin([(0,.014),(.030,.014),(.034,.002)],'Black','body',18,c=(-1.655,.802,1.075))
