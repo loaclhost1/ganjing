@@ -19,7 +19,10 @@ const random=n=>[...crypto.getRandomValues(new Uint8Array(n))].map(b=>b.toString
 async function seal(pass,salt){const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveBits']),b=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode(salt),iterations:100000},k,256);return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 const same=(a,b)=>{let d=a.length^b.length;for(let i=0;i<a.length;i++)d|=a.charCodeAt(i)^b.charCodeAt(i%(b.length||1));return d===0}
 
-export default{async fetch(req,env){const u=new URL(req.url);if(!u.pathname.startsWith('/api/'))return env.ASSETS.fetch(req);
+export default{async fetch(req,env){const u=new URL(req.url);
+ // the first address only sends people on to the new one, see old-address.jsonc
+ if(env.MOVED_TO)return Response.redirect(env.MOVED_TO+u.pathname+u.search,302);
+ if(!u.pathname.startsWith('/api/'))return env.ASSETS.fetch(req);
  // other websites may not write here or join the live rooms
  if(req.method!=='GET'||req.headers.get('upgrade')){let h='';try{h=new URL(req.headers.get('origin')).host}catch{}if(h!==u.host)return fail('origin',403)}
  return env.CITY.get(env.CITY.idFromName('lucknow'),{locationHint:'apac'}).fetch(req)}};

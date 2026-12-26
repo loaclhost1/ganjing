@@ -16,8 +16,10 @@ This uses Cloudflare's free plan. You need Node.js. On a new computer, run `npm 
 
 1. Make a free account at https://dash.cloudflare.com/sign-up and confirm your email.
 2. Open a terminal in the `server` folder and run `npm run login`. A Cloudflare page opens. Press Allow.
-3. Run `npm run launch`. The first time, it asks for a name for your web address. It then prints the address of the game.
+3. Run `npm run launch`. It prints the address of the game. The first part of the address is `name` in `server/wrangler.jsonc`.
 4. In the game open Stalls > My login. Your user ID is `owner` and your password is the code in `server/my-owner-code.txt`. Do not share it.
+
+The game is online at https://ganjing.lucknow-3d.workers.dev. The first address, https://lucknow-3d.lucknow-3d.workers.dev, sends people there (`server/old-address.jsonc`).
 
 Run `npm run launch` again after any change, and about once a week. It also takes a fresh copy of the stalls. If the free daily limit runs out, that copy is shown.
 

@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // the first part of the public web address: lucknow-3d.<your account>.workers.dev
-  "name": "lucknow-3d",
+  // the first part of the public web address: ganjing.<your account>.workers.dev
+  "name": "ganjing",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
   // game files are served straight from Cloudflare and do not use up the daily request limit

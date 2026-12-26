@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // the first address, lucknow-3d.<your account>.workers.dev: it sends everybody to the new one and keeps its old storage
+  // to put it online: node node_modules/wrangler/bin/wrangler.js deploy --config old-address.jsonc
+  "name": "lucknow-3d",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "vars": { "MOVED_TO": "https://ganjing.lucknow-3d.workers.dev" },
+  "durable_objects": { "bindings": [{ "name": "CITY", "class_name": "City" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["City"] }]
+}
