@@ -6,15 +6,79 @@ const cv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;r
 const tex=(c,rx,ry=rx,srgb=true)=>{const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(rx,ry);t.anisotropy=8;if(srgb)t.colorSpace=THREE.SRGBColorSpace;return t};
 function speck(g,w,h,n,a,r,seed,lo=0,hi=255){const R=rng(seed);for(let i=0;i<n;i++){const v=lo+R()*(hi-lo)|0;g.fillStyle=`rgba(${v},${v},${v},${a*R()})`;const s=.5+R()*r;g.fillRect(R()*w,R()*h,s,s)}}
 function blotch(g,w,h,n,rad,col,seed){const R=rng(seed);for(let i=0;i<n;i++){const x=R()*w,y=R()*h,r=rad*(.4+R());for(const dx of[-w,0,w])for(const dy of[-h,0,h]){if(x+dx<-r||x+dx>w+r||y+dy<-r||y+dy>h+r)continue;const q=g.createRadialGradient(x+dx,y+dy,0,x+dx,y+dy,r);q.addColorStop(0,col);q.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=q;g.fillRect(x+dx-r,y+dy-r,2*r,2*r)}}}
-export function asphalt(){const[c,g]=cv(512,512);g.fillStyle='#8b8a88';g.fillRect(0,0,512,512);blotch(g,512,512,16,120,'rgba(25,25,28,.28)',1);blotch(g,512,512,12,90,'rgba(150,145,138,.16)',2);speck(g,512,512,26000,.3,1.6,3);
-  const R=rng(8);g.strokeStyle='rgba(18,18,20,.5)';g.lineWidth=1.3;for(let i=0;i<5;i++){let x=R()*512,y=R()*512;g.beginPath();g.moveTo(x,y);for(let k=0;k<9;k++)g.lineTo(x+=(R()-.5)*60,y+=(R()-.3)*45);g.stroke()}return tex(c,1/7)}
-export function pavers(){const[c,g]=cv(512,512),R=rng(5),P=['#a87566','#9c6a5c','#b38172','#94635a'],Q=['#9c8478','#91796d','#a68d80'];g.fillStyle='#4c3a33';g.fillRect(0,0,512,512);
-  for(let y=0;y<16;y++)for(let x=-1;x<8;x++){const grey=(y>>2)%4===3,p=grey?Q:P;g.fillStyle=p[R()*p.length|0];g.fillRect(x*64+(y%2)*32+1.5,y*32+1.5,61,29)}speck(g,512,512,9000,.22,2,6);blotch(g,512,512,9,90,'rgba(30,20,15,.2)',7);return tex(c,1/2.2)}
+// Shared ground materials. Red stores height and green stores roughness, both linear.
+// Surface wear changes the highlight separately from the colour of the stone.
+function finishGround(c,detail,rx,ry,scale){
+ const relief=tex(detail,rx,ry,false);
+ return {map:tex(c,rx,ry),roughness:1,roughnessMap:relief,bumpMap:relief,bumpScale:scale};
+}
+export function asphalt(){
+ const w=768,h=768,[c,g]=cv(w,h),[detail,d]=cv(w,h),R=rng(803);
+ g.fillStyle='#838588';g.fillRect(0,0,w,h);
+ blotch(g,w,h,42,125,'rgba(31,29,35,.24)',1);
+ blotch(g,w,h,78,54,'rgba(163,155,141,.16)',2);
+ // Shallow, irregular repairs, with finer fractures branching off them.
+ for(let i=0;i<7;i++){
+  let x=95+R()*(w-190),y=90+R()*(h-180),a=R()*6.28;
+  g.beginPath();g.moveTo(x,y);
+  for(let j=0;j<14;j++){
+   a+=(R()-.5)*1.3;
+   x+=Math.cos(a)*(4+R()*9);y+=Math.sin(a)*(4+R()*9);
+   g.lineTo(x,y);
+   if(j===7){g.lineTo(x+13,y-9);g.lineTo(x+19,y-21);g.moveTo(x,y)}
+  }
+  g.strokeStyle='rgba(48,40,34,.2)';g.lineWidth=3.2;g.stroke();
+  g.strokeStyle='rgba(22,24,29,.54)';g.lineWidth=.9;g.stroke();
+ }
+ const paint=g.getImageData(0,0,w,h),data=paint.data,relief=d.createImageData(w,h);
+ for(let y=0;y<h;y++){
+  const phase=y/h*2*Math.PI,shift=.06*Math.sin(phase)+.045*Math.sin(phase*3);
+  for(let x=0;x<w;x++){
+   const i=4*(y*w+x),u=x/w*8.4;
+   const dist=Math.abs(Math.abs((u%4.2)-2.1+shift)-.82);
+   const polish=Math.exp(-dist*dist*9)*(.83+.17*Math.cos(phase*2+u));
+   const grit=(R()+R()-1),v=data[i],chip=R()<.028?R()*45:0;
+   const tone=grit*27+chip-10*polish;
+   data[i]+=tone;data[i+1]+=tone;data[i+2]+=tone;
+   relief.data[i]=115+grit*55+chip+(v-112)*.7;
+   relief.data[i+1]=178-52*polish+grit*23+(v-112)*.72;
+   relief.data[i+3]=255;
+  }
+ }
+ g.putImageData(paint,0,0);d.putImageData(relief,0,0);
+ return finishGround(c,detail,1/8.4,1/9.6,.38);
+}
+export function pavers(){
+ const [c,g]=cv(512,512),[detail,d]=cv(512,512),R=rng(5);
+ const clay=['#b87e65','#ac7660','#b88973','#a16d5d','#ad7b68','#b2816a'];
+ const sand=['#a69382','#b5a494','#a08c7c','#a99482'];
+ g.fillStyle='#635447';g.fillRect(0,0,512,512);
+ d.fillStyle='rgb(40,238,0)';d.fillRect(0,0,512,512);
+ function tile(ctx,x,y,w,h,r,col){
+  ctx.fillStyle=col;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill();
+ }
+ for(let row=0;row<16;row++)for(let col=0;col<8;col++){
+  const palette=row>=12?sand:clay,tint=palette[R()*palette.length|0];
+  const end=R()*1.4+2,rough=125+R()*60|0,height=176+R()*26|0;
+  const x=col*64+row%2*32,y=row*32;
+  for(const X of x>448?[x,x-512]:[x]){
+   tile(g,X+1,y+1,62,30,end,tint);
+   tile(g,X+1,y+1,62,30,end,'rgba(255,235,195,.22)');
+   tile(g,X+2,y+2,61,29,end,'rgba(48,29,24,.4)');
+   tile(g,X+2,y+2,60,28,end,tint);
+   tile(d,X+1,y+1,62,30,end,'rgb(102,205,0)');
+   tile(d,X+2,y+2,60,28,end,'rgb('+height+','+rough+',0)');
+  }
+ }
+ speck(g,512,512,24000,.23,1.45,6);blotch(g,512,512,20,87,'rgba(46,28,20,.2)',7);
+ speck(d,512,512,18000,.14,2,8);
+ return finishGround(c,detail,1/2.2,1/2.2,.43);
+}
 export function yard(){const[c,g]=cv(512,512),R=rng(15);g.fillStyle='#6b4a3c';g.fillRect(0,0,512,512);g.save();
   for(let i=-8;i<24;i++)for(let j=-8;j<24;j++){const P=['#b0806d','#a37361','#ba8d79','#a9806d'];const k=((i+j)%4+4)%4;g.fillStyle=P[R()*4|0];const x=i*32,y=j*32;if(k===0)g.fillRect(x+1,y+1,62,30);else if(k===2)g.fillRect(x+1,y+1,30,62)}g.restore();g.fillStyle='#b9ab98';g.fillRect(0,0,512,34);g.fillRect(0,0,34,512);speck(g,512,512,8000,.2,2,16);return tex(c,1/4)}
 export function plaster(){const[c,g]=cv(512,512);g.fillStyle='#f2ede6';g.fillRect(0,0,512,512);blotch(g,512,512,20,110,'rgba(110,80,55,.10)',21);blotch(g,512,512,12,70,'rgba(255,255,255,.35)',22);
   const R=rng(23);for(let i=0;i<26;i++){const x=R()*512,l=60+R()*190,q=g.createLinearGradient(0,0,0,l);q.addColorStop(0,'rgba(70,50,38,.2)');q.addColorStop(1,'rgba(70,50,38,0)');g.fillStyle=q;g.fillRect(x,0,2+R()*9,l)}speck(g,512,512,9000,.1,1.6,24);return tex(c,1/5)}
-export function slabs(){const[c,g]=cv(512,512),R=rng(31);for(let y=0;y<4;y++)for(let x=0;x<8;x++){const v=205+R()*50|0;g.fillStyle=`rgb(${v},${v-6},${v-14})`;g.fillRect(x*64,y*128+(x%2)*40,63,127);g.fillRect(x*64,y*128+(x%2)*40-512,63,127)}speck(g,512,512,14000,.14,1.6,32);return tex(c,1/8)}
+export function slabs(){const[c,g]=cv(512,512),R=rng(31);g.fillStyle='#9d958c';g.fillRect(0,0,512,512);for(let y=0;y<4;y++)for(let x=0;x<8;x++){const v=205+R()*50|0;g.fillStyle=`rgb(${v},${v-6},${v-14})`;g.fillRect(x*64,y*128+(x%2)*40,63,127);g.fillRect(x*64,y*128+(x%2)*40-512,63,127)}speck(g,512,512,14000,.14,1.6,32);return tex(c,1/8)}
 export function kerb(a,b){const[c,g]=cv(128,16);g.fillStyle=a;g.fillRect(0,0,64,16);g.fillStyle=b;g.fillRect(64,0,64,16);speck(g,128,16,300,.3,2,41);return tex(c,1)}
 export function sideWall(){const S=1024,[c,g]=cv(S,S),[e,f]=cv(S,S),R=rng(51);g.drawImage(plaster().image,0,0,S,S);f.fillStyle='#000';f.fillRect(0,0,S,S);
   for(let y=0;y<4;y++)for(let x=0;x<4;x++){if(R()<.18)continue;const X=x*256+82,Y=y*256+66,w=92,h=112;g.fillStyle='#d8ccb8';g.fillRect(X-9,Y-9,w+18,h+18);const q=g.createLinearGradient(X,Y,X+w,Y+h);q.addColorStop(0,'#2b3a42');q.addColorStop(.5,'#5c717a');q.addColorStop(1,'#1c262b');g.fillStyle=q;g.fillRect(X,Y,w,h);g.fillStyle='#3a2a20';g.fillRect(X+w/2-3,Y,6,h);g.fillRect(X,Y+h*.36,w,5);g.fillStyle='rgba(60,45,35,.35)';g.fillRect(X-14,Y-24,w+28,13);
