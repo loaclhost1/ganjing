@@ -15,3 +15,5 @@ tools/_*
 video/_work/
 video/*.mp4
 game/_t.js
+
+video/stills/
