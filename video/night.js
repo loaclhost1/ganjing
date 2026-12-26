@@ -20,7 +20,7 @@ const room=(t,r=30)=>{const c=G.car;for(const o of G.TR.run){const d=Math.hypot(
 const insideOn=on=>{for(let i=0;i<4&&($('seat').getAttribute('aria-pressed')==='true')!==on;i++)$('seat').click()};
 window.FOLK=150;let CK=699;
 SHOT.add({
-nopen:{place:'ganj',dur:8,make:()=>({...drone([[0,214,-3.4,2.6,176,-1.5,5.6,44],[2,196,-3.6,4.6,150,-.8,5.4,44],[4,172,-3.4,6.6,126,-.4,5.0,44],[8,118,-2.6,7.4,74,1.2,4.6,44]],[196,-7.9,-14],{S:40}),over:[skies('day',[[1.75,'evening'],[3.75,'night']],5.2),hero(4.6,7.6)]})},
+nopen:{place:'ganj',dur:5,make:()=>({...drone([[0,206,-3.5,3.4,164,-1.2,5.5,44],[1,196,-3.6,4.6,150,-.8,5.4,44],[2,183,-3.5,5.8,138,-.6,5.2,44],[5,144,-3.0,7.2,100,.5,4.8,44]],[196,-7.9,-14],{S:40}),over:[flash(.4),skies('day',[[.75,'evening'],[1.75,'night']],3.2),hero(2.4,4.6)]})},
 nlights:{place:'ganj',dur:4,make:()=>({...drone([[0,296,-3.6,2.0,318,-1.2,6.4,38],[4,314,-3.0,3.6,346,-.8,5.2,38]],[312,-7.9,4]),over:[cap('Festive lights on <em>every street</em>')]})},
 nwrang:{place:'ganj',dur:4,make:()=>{sitIn('wrangler',318,-4.9);return{cine:1,warm:40,over:[flash(.4),cap('New: <em>Wrangler Rubicon</em>')],pre(t){room(t);if(t>.4)steer(-4.9,1,14,3.5);else G.keys.clear()},post(t){const a=.98-t*.12,r=5.3-t*.12;rel(Math.cos(a)*r,-Math.sin(a)*r,.9+t*.12,0,0,.95,40)}}}},
 nseat:{place:'ganj',dur:2,make:()=>{sitIn('wrangler',236,-4.8);insideOn(true);return{cine:1,warm:0,run:60,over:[cap('Take the <em>driver’s seat</em>')],pre(t){room(t,24);steer(-4.8,1,16,13)},end(){insideOn(false)}}}},
