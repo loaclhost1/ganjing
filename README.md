@@ -35,7 +35,7 @@ Run `npm run launch` again after any change, and about once a week. It also take
 
 ## Lighting and photos
 
-Choose Day, Sunset or Night on the start screen. During a walk or drive, open **Go to** or press **Y** to cycle through the three looks. Sunset is the default. Your browser remembers your choice across places and visits.
+Choose Day, Sunset or Night on the start screen. During a walk or drive, open **Go to** or press **Y** (or tap the small round Y button beside the map) to cycle through the three looks. Sunset is the default. Your browser remembers your choice across places and visits.
 
 Press **J** or choose **Go to → Save photo** to download a PNG of the current camera view without the controls or minimap. Press **V** to switch cameras before taking a shot. The photo uses the current rendering resolution.
 
@@ -60,7 +60,7 @@ The tunes in `game/music/` were written for this game (`tools/make_music.py`), s
 - `game/purana.js`: Rumi Darwaza, Bara Imambara, Asafi Mosque, Clock Tower, Satkhanda, Chota Imambara
 - `game/univ.js`: Lucknow University with the Hanuman Setu temple opposite its gate, Gomti bridge
 - `game/path.js`: Ekana Stadium, Phoenix Palassio, Lulu Mall
-- `game/car.js`, `game/scorpio.json`, `game/porsche.json`: the cars you drive. `tools/make_scorpio.py` builds the Scorpio N in Blender; the Porsche 911 comes from the Blender model through `tools/make_porsche.py`
+- `game/car.js`, `game/scorpio.json`, `game/porsche.json`, `game/wrangler.json`: the cars you drive. `tools/make_scorpio.py` builds the Scorpio N in Blender and `tools/make_wrangler.py` the 2015 Jeep Wrangler Rubicon, both from scratch; the Porsche 911 comes from the Blender model through `tools/make_porsche.py`
 - `game/kafila.js`: the tour in four Scorpios; `game/chai.js`: Sharma Chai; `game/bells.js`: the temple bells; `game/music.js`: tunes and temple music
 - `game/festive.js`: the festive lights on trees, poles, roads and monuments; `game/divider.js`: the broken divider that you can cross
 - `game/kit.js`: arches, domes, minarets and other parts used to build the monuments
