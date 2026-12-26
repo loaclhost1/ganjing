@@ -59,8 +59,8 @@ export function makeWorld(scene,data,gltf,low){
  const mesh=(g,m,cast=true,recv=true)=>{const b=new THREE.BufferGeometry();b.setAttribute('position',new THREE.Float32BufferAttribute(g.p,3));b.setAttribute('uv',new THREE.Float32BufferAttribute(g.u,2));if(g.c.length)b.setAttribute('color',new THREE.Float32BufferAttribute(g.c,3));b.setIndex(g.i);b.computeVertexNormals();const o=new THREE.Mesh(b,m);o.castShadow=cast;o.receiveShadow=recv;scene.add(o);return o};
  // ---- ground: strips swept along the centre line ----
  const strip=(l0,l1,y0,y1,m,s0=0,s1=(N-1)*DS,step=3,uvS=1)=>{const g=geo();for(let s=s0;s<s1-.01;s+=step){const e=Math.min(s1,s+step),a=at(s,l0,{}),b=at(s,l1,{}),c=at(e,l1,{}),d=at(e,l0,{}),w=Math.hypot(l1-l0,y1-y0);quad(g,[a.x,y0,a.z],[d.x,y0,d.z],[c.x,y1,c.z],[b.x,y1,b.z],uvS===1?[l0,s,l0,e,l0+w,e,l0+w,s]:[s*uvS,0,e*uvS,0,e*uvS,1,s*uvS,1])}return mesh(g,m,false)};
- const mA=std({...T.asphalt(),color:'#b8b8ba'}),mP=std(T.pavers()),mK=std({map:T.kerb('#d8a412','#17171a'),roughness:.7}),mKg=std({color:'#aca69c'}),mL=std({color:'#e8e6de',roughness:.7,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});
- for(const m of[mA,mP,mK,mL])m.side=THREE.DoubleSide;
+ const mA=std({map:T.asphalt(),color:'#b4b2b0',roughness:.92}),mP=std({map:T.pavers(),roughness:.8}),mK=std({map:T.kerb('#d8a412','#17171a'),roughness:.7}),mKg=std({color:'#aca69c'}),mL=std({color:'#e8e6de',roughness:.7,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});
+ for(const[m,b]of[[mA,1.2],[mP,.7]]){m.bumpMap=m.map;m.bumpScale=b}for(const m of[mA,mP,mK,mL])m.side=THREE.DoubleSide;
  const base=new THREE.Mesh(new THREE.PlaneGeometry(3000,3000).rotateX(-Math.PI/2),std({color:'#8d7f70',roughness:1}));base.position.y=-.06;base.receiveShadow=true;scene.add(base);
  strip(-ROAD,ROAD,0,0,mA,-6,780);
  const OPEN=[[443,459]]; // Shahnajaf Road mouth, north-east side
@@ -121,7 +121,7 @@ export function makeWorld(scene,data,gltf,low){
  {const m=new THREE.MeshBasicMaterial({map:T.footShade(),transparent:true,depthWrite:false,side:THREE.DoubleSide,polygonOffset:true,polygonOffsetFactor:-3,polygonOffsetUnits:-3});mesh(shade,m,false,false)}
  // ---- cathedral, metro, end barriers ----
  const cp=at(CATH.s,CATH.l,{}),cry=Math.atan2(cp.tz,-cp.tx);put('cathedral',cp.x,KERB,cp.z,cry,1,1,1,null,CATH.s);
- const yardTex=T.yard(),yardM=std({map:yardTex,bumpMap:yardTex,bumpScale:.38,roughness:.69});yardM.side=THREE.DoubleSide;strip(13.5,106,KERB+.012,KERB+.012,yardM,468,540);
+ const yardM=std({map:T.yard(),roughness:.9});yardM.side=THREE.DoubleSide;strip(13.5,106,KERB+.012,KERB+.012,yardM,468,540);
  const cax={x:-cp.tx,z:-cp.tz}; // local +x of the cathedral in world space
  const cl=(x,z)=>{const dx=x-cp.x,dz=z-cp.z,ox=Math.sin(cry),oz=Math.cos(cry);return{a:dx*oz-dz*ox,o:dx*ox+dz*oz}}; // a = across, o = outward from the front wall
  const stairW=o=>9.0-4.6*Math.min(1,(15-o)/11.4);
