@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Lucknow 3D</title><!--share--><!--/share-->
-<meta name="claude:search" content="A walkable 3D Lucknow in evening light, seen in third person like an open-world game. Choose Hazratganj market, Purana Lucknow, Lucknow University with the river bridge, or Shaheed Path, then walk, drive a car, drink chai at a stall, ring the temple bells and make a wish, or join Kafila mode, a guided tour in four black Scorpios. Has stalls people can set up, a guide, traffic, a crowd, a minimap, background tunes and temple music. Also known as a virtual market, Ganjing simulator or 3D Lucknow.">
+<html lang="en"><head><meta charset="utf-8"><title>Lucknow 3D</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237a1020'/%3E%3Cpath d='M7 27V15a9 9 0 0 1 18 0v12h-5V16a4 4 0 0 0-8 0v11z' fill='%23ffd98c'/%3E%3C/svg%3E"><!--share--><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="website"><meta property="og:title" content="Walk through Lucknow in 3D"><meta property="og:description" content="Hazratganj, Rumi Darwaza, Lucknow University and Shaheed Path in your browser. Take a free stall for your shop."><meta property="og:url" content="https://lucknow-3d.lucknow-3d.workers.dev/"><meta property="og:image" content="https://lucknow-3d.lucknow-3d.workers.dev/share.jpg"><meta name="twitter:image" content="https://lucknow-3d.lucknow-3d.workers.dev/share.jpg"><!--/share-->
+<meta name="claude:search" content="A walkable 3D Lucknow by day, at sunset or at night, seen in third person like an open-world game. Choose Hazratganj market, Purana Lucknow, Lucknow University with the river bridge, or Shaheed Path, then walk, drive a car, drink chai at a stall, ring the temple bells and make a wish, or join Kafila mode, a guided tour in four black Scorpios. Has stalls people can set up, a guide, traffic, a crowd, a minimap, background tunes and temple music. Also known as a virtual market, Ganjing simulator or 3D Lucknow.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Yeseva+One&family=Poppins:wght@600&family=Kaushan+Script&family=Mukta:wght@400;600&display=swap">
@@ -72,10 +73,27 @@ body:not(.ready) .late,.ready #load,.play #intro,body:not(.play) .hud{display:no
 #stall:has(#sEdit[hidden]){max-height:calc(100dvh - 88px)}#sDesk,#sOffer,#sTalk{min-height:0}#tLike svg{fill:none;stroke:currentColor;stroke-width:2;margin-right:7px}#tLike b{margin-left:7px}#tLike b:empty{display:none}#tLike[aria-pressed=true]{background:#c3203a;color:#fff}#tLike[aria-pressed=true] svg{fill:currentColor}#tLike:disabled{opacity:1;cursor:default}@media(prefers-reduced-motion:no-preference){#tLike.pop svg{animation:pop .45s}}@keyframes pop{40%{transform:scale(1.7)}}
 
 #sDesk h3{font:400 23px/1.2 "Rozha One",serif;color:var(--gold);margin:16px 0 8px}#dList>div{border-top:1px solid rgba(255,217,140,.3);padding:12px 0;display:grid;gap:3px;overflow-wrap:anywhere}#dList b{font-size:19px}#dList p{margin:4px 0 8px;white-space:pre-wrap}#dList{margin-bottom:12px}
+/* The lighting controls are shared by the welcome screen and Go to menu. */
+.times{display:flex;gap:5px}
+.times button::before{content:"";display:inline-block;vertical-align:-1px;width:13px;height:13px;border-radius:50%;margin-right:7px;box-shadow:0 0 0 1px #ffecce66}
+[data-time=day]::before{background:linear-gradient(#4d9bd8,#d9f5ff)}
+[data-time=evening]::before{background:linear-gradient(#7864ad,#ffb259)}
+[data-time=night]::before{background:radial-gradient(circle at 66% 32%,#fff5d7 15%,transparent 19%),linear-gradient(#142449,#4d61a4)}
+#placeList .lightTitle{margin:9px 12px 5px;color:var(--peach);font-size:14px}
+#placeList .times{padding:0 6px 6px}
+#placeList .times button{flex:1;padding:6px 2px;text-align:center;font-size:15px;background:#fff1d916}
+#placeList .times [aria-pressed=true]{background:var(--gold);color:var(--wal)}
+#placeList #photo{border-top:1px solid #ffd98c47;border-radius:0 0 6px 6px}
+@media(min-width:701px){#placeList{left:0;right:auto}}
+@media(max-width:1150px) and (min-width:701px){#bar2>button,#bar2 summary{padding:0 9px}#help{top:68px}#bar2 kbd{display:none}}
+@media(max-width:700px){#intro .pick{gap:5px}#intro .pick button{padding:0 9px;font-size:15px}#intro .pick span{margin-right:2px}#intro .times{max-width:100%;flex-wrap:wrap}#bar2>button,#bar2 summary{padding:0 clamp(3px,1.45vw,9px)}}
+@media(max-width:360px){#bar2>button,#bar2 summary{font-size:12px;padding:0 4px}}
+#intro{align-items:safe flex-end;pointer-events:auto}
 </style></head><body>
 <canvas id="view" tabindex="0" aria-label="3D view of Hazratganj market street"></canvas>
-<section id="intro"><div><div><h1 lang="hi">लखनऊ</h1><p class="late">Choose a place to start. Only that place opens, and you can change it later from the menu.</p>
+<section id="intro"><div><div><h1 lang="hi">लखनऊ</h1><p class="late">Choose a starting point. Use Go to during your walk to change places or save a photo.</p>
 <div id="spawn" class="late" role="group" aria-label="Choose a place"><button data-start="ganj"><b>Hazratganj</b><span lang="hi">हज़रतगंज</span><small>Market road, Cathedral, Sahu Cinema</small></button><button data-start="purana"><b>Purana Lucknow</b><span lang="hi">पुराना लखनऊ</span><small>Rumi Darwaza, both Imambaras, Ghanta Ghar</small></button><button data-start="univ"><b>Lucknow University</b><span lang="hi">लखनऊ विश्वविद्यालय</span><small>Campus, with Hanuman Setu opposite</small></button><button data-start="path"><b>Shaheed Path</b><span lang="hi">शहीद पथ</span><small>Ekana Stadium, Lulu Mall</small></button></div>
+<div class="pick late"><span>Light</span><div class="times" role="group" aria-label="Time of day"></div></div>
 <div class="pick late" role="group" aria-label="Choose your walker"><span>Walk as</span><button data-walker="shirt">Shirt</button><button data-walker="saree">Saree</button><button data-walker="kurta">Kurta</button><button data-walker="salwar">Salwar</button></div><div class="pick late" role="group" aria-label="Choose your car"><span>Drive</span><button data-car="scorpio">Scorpio N</button><button data-car="porsche">Porsche 911</button><button data-car="cream">Cream classic</button></div><label id="nick" class="late" hidden>Your name, shown to others here <input id="nickIn" type="text" maxlength="16" autocomplete="off" placeholder="Visitor"></label><small class="late">Street layout © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Many shop names are placeholders.</small></div>
 <div id="load"><span id="say">Loading the street</span><progress id="bar" max="1" value="0.05"></progress></div></div></section>
 <canvas id="map" class="hud" width="420" height="300" aria-hidden="true"></canvas>

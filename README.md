@@ -31,9 +31,15 @@ Run `npm run launch` again after any change, and about once a week. It also take
 
 - "Crowd around you" counts the people in the street near the visitor, who are part of the game. "Visitors online" is the real number of visitors and appears from two upwards.
 
+## Lighting and photos
+
+Choose Day, Sunset or Night on the start screen. During a walk or drive, open **Go to** or press **Y** to cycle through the three looks. Sunset is the default. Your browser remembers your choice across places and visits.
+
+Press **J** or choose **Go to → Save photo** to download a PNG of the current camera view without the controls or minimap. Press **V** to switch cameras before taking a shot. The photo uses the current rendering resolution.
+
 ## Keys
 
-W A S D walk or drive, Shift sprint, Space jump, V camera, E drive or get out, C bring my car, H horn, T talk, chai, bells or a free stall, G namaste, K Kafila mode, Z and X previous and next place, L Hindi or English, Q guide, P places, 1 to 4 straight to a place, B stalls, M music, N mute, O clothes or car, I list of keys. The names of the keys are in `KEYS` in `game/main.js`.
+W A S D walk or drive, Shift sprint, Space jump, V camera, Y lighting, J save photo, E drive or get out, C bring my car, H horn, T talk, chai, bells or a free stall, G namaste, K Kafila mode, Z and X previous and next place, L Hindi or English, Q guide, P places, 1 to 4 straight to a place, B stalls, M music, N mute, O clothes or car, I list of keys. The names of the keys are in `KEYS` in `game/main.js`.
 
 ## Music
 
@@ -46,6 +52,7 @@ The tunes in `game/music/` were written for this game (`tools/make_music.py`), s
 ## What is where
 
 - `game/index.html`, `game/main.js`: the page, controls, the start menu and the in-game menus
+- `game/sky.js` and `game/textures.js` generate the sky, lighting presets and surface textures
 - `game/world.js`: Hazratganj
 - `game/area.js`: builds the other three places (road, shops, lamps, walking rules)
 - `game/purana.js`: Rumi Darwaza, Bara Imambara, Asafi Mosque, Clock Tower, Satkhanda, Chota Imambara
