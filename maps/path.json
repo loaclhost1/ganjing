@@ -1,0 +1,3035 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-26T06:09:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 10902298853,
+  "lat": 26.8112572,
+  "lon": 81.0167842,
+  "tags": {
+    "leisure": "stadium",
+    "name": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium",
+    "sport": "cricket",
+    "wikidata": "Q109373985"
+  }
+},
+{
+  "type": "node",
+  "id": 10959838691,
+  "lat": 26.7855815,
+  "lon": 80.9923674,
+  "tags": {
+    "brand": "Lulu Hypermarket",
+    "brand:wikidata": "Q6702930",
+    "name": "Lulu Hypermarket",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 10959840177,
+  "lat": 26.7849087,
+  "lon": 80.9918758,
+  "tags": {
+    "name": "Lulu Fashion",
+    "shop": "fashion_accessories"
+  }
+},
+{
+  "type": "node",
+  "id": 11697661748,
+  "lat": 26.7713352,
+  "lon": 80.9846453,
+  "tags": {
+    "name": "Shaheed Memorial Public School",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "way",
+  "id": 99514170,
+  "bounds": {
+    "minlat": 26.7798669,
+    "minlon": 81.0040062,
+    "maxlat": 26.8016467,
+    "maxlon": 81.0550628
+  },
+  "geometry": [
+    { "lat": 26.8016467, "lon": 81.0040062 },
+    { "lat": 26.8015815, "lon": 81.0044105 },
+    { "lat": 26.8015440, "lon": 81.0046882 },
+    { "lat": 26.8013767, "lon": 81.0055560 },
+    { "lat": 26.8013131, "lon": 81.0058462 },
+    { "lat": 26.8011936, "lon": 81.0062361 },
+    { "lat": 26.8010596, "lon": 81.0065730 },
+    { "lat": 26.8008892, "lon": 81.0069498 },
+    { "lat": 26.8007412, "lon": 81.0071558 },
+    { "lat": 26.8005739, "lon": 81.0073710 },
+    { "lat": 26.8002973, "lon": 81.0077267 },
+    { "lat": 26.7997243, "lon": 81.0083570 },
+    { "lat": 26.7993813, "lon": 81.0087211 },
+    { "lat": 26.7989298, "lon": 81.0092187 },
+    { "lat": 26.7988247, "lon": 81.0093346 },
+    { "lat": 26.7984520, "lon": 81.0097454 },
+    { "lat": 26.7983352, "lon": 81.0098741 },
+    { "lat": 26.7979308, "lon": 81.0103198 },
+    { "lat": 26.7978194, "lon": 81.0104448 },
+    { "lat": 26.7970117, "lon": 81.0113517 },
+    { "lat": 26.7966162, "lon": 81.0118804 },
+    { "lat": 26.7958766, "lon": 81.0129396 },
+    { "lat": 26.7957149, "lon": 81.0131715 },
+    { "lat": 26.7947342, "lon": 81.0145775 },
+    { "lat": 26.7945799, "lon": 81.0147987 },
+    { "lat": 26.7943002, "lon": 81.0152023 },
+    { "lat": 26.7941188, "lon": 81.0154641 },
+    { "lat": 26.7940195, "lon": 81.0156194 },
+    { "lat": 26.7936256, "lon": 81.0162354 },
+    { "lat": 26.7932768, "lon": 81.0166782 },
+    { "lat": 26.7930606, "lon": 81.0170266 },
+    { "lat": 26.7925587, "lon": 81.0178350 },
+    { "lat": 26.7920474, "lon": 81.0186866 },
+    { "lat": 26.7913971, "lon": 81.0199804 },
+    { "lat": 26.7910041, "lon": 81.0207406 },
+    { "lat": 26.7908884, "lon": 81.0209645 },
+    { "lat": 26.7908334, "lon": 81.0210708 },
+    { "lat": 26.7907087, "lon": 81.0213120 },
+    { "lat": 26.7902803, "lon": 81.0221409 },
+    { "lat": 26.7892645, "lon": 81.0241707 },
+    { "lat": 26.7888449, "lon": 81.0249873 },
+    { "lat": 26.7884796, "lon": 81.0256981 },
+    { "lat": 26.7879526, "lon": 81.0265698 },
+    { "lat": 26.7872154, "lon": 81.0277802 },
+    { "lat": 26.7868728, "lon": 81.0283303 },
+    { "lat": 26.7867094, "lon": 81.0286670 },
+    { "lat": 26.7865599, "lon": 81.0290698 },
+    { "lat": 26.7863553, "lon": 81.0300993 },
+    { "lat": 26.7863424, "lon": 81.0301641 },
+    { "lat": 26.7863121, "lon": 81.0303166 },
+    { "lat": 26.7862990, "lon": 81.0303826 },
+    { "lat": 26.7859549, "lon": 81.0321137 },
+    { "lat": 26.7857453, "lon": 81.0333136 },
+    { "lat": 26.7853507, "lon": 81.0353866 },
+    { "lat": 26.7852318, "lon": 81.0360109 },
+    { "lat": 26.7847482, "lon": 81.0387052 },
+    { "lat": 26.7847192, "lon": 81.0388646 },
+    { "lat": 26.7843499, "lon": 81.0408942 },
+    { "lat": 26.7841201, "lon": 81.0418893 },
+    { "lat": 26.7840846, "lon": 81.0420070 },
+    { "lat": 26.7839826, "lon": 81.0422336 },
+    { "lat": 26.7837974, "lon": 81.0425268 },
+    { "lat": 26.7837674, "lon": 81.0425658 },
+    { "lat": 26.7836821, "lon": 81.0426766 },
+    { "lat": 26.7823045, "lon": 81.0444949 },
+    { "lat": 26.7822616, "lon": 81.0445516 },
+    { "lat": 26.7817310, "lon": 81.0453047 },
+    { "lat": 26.7816325, "lon": 81.0454950 },
+    { "lat": 26.7813360, "lon": 81.0460679 },
+    { "lat": 26.7812979, "lon": 81.0461415 },
+    { "lat": 26.7812678, "lon": 81.0461997 },
+    { "lat": 26.7811865, "lon": 81.0464081 },
+    { "lat": 26.7810639, "lon": 81.0467223 },
+    { "lat": 26.7809110, "lon": 81.0471960 },
+    { "lat": 26.7808005, "lon": 81.0476140 },
+    { "lat": 26.7807417, "lon": 81.0478984 },
+    { "lat": 26.7806995, "lon": 81.0482016 },
+    { "lat": 26.7805457, "lon": 81.0495138 },
+    { "lat": 26.7804710, "lon": 81.0501510 },
+    { "lat": 26.7803569, "lon": 81.0512083 },
+    { "lat": 26.7803048, "lon": 81.0517733 },
+    { "lat": 26.7802988, "lon": 81.0518208 },
+    { "lat": 26.7801898, "lon": 81.0526777 },
+    { "lat": 26.7800069, "lon": 81.0540284 },
+    { "lat": 26.7799760, "lon": 81.0542564 },
+    { "lat": 26.7798669, "lon": 81.0550628 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "motorroad": "no",
+    "name": "Sultanpur Road",
+    "oneway": "yes",
+    "ref": "NH731",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 209205200,
+  "bounds": {
+    "minlat": 26.8083739,
+    "minlon": 81.0101323,
+    "maxlat": 26.8117842,
+    "maxlon": 81.0133149
+  },
+  "geometry": [
+    { "lat": 26.8083739, "lon": 81.0101323 },
+    { "lat": 26.8092114, "lon": 81.0111761 },
+    { "lat": 26.8097664, "lon": 81.0117355 },
+    { "lat": 26.8103693, "lon": 81.0122265 },
+    { "lat": 26.8117842, "lon": 81.0133149 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205202,
+  "bounds": {
+    "minlat": 26.8082699,
+    "minlon": 81.0102536,
+    "maxlat": 26.8117249,
+    "maxlon": 81.0134266
+  },
+  "geometry": [
+    { "lat": 26.8117249, "lon": 81.0134266 },
+    { "lat": 26.8116121, "lon": 81.0133430 },
+    { "lat": 26.8102034, "lon": 81.0123016 },
+    { "lat": 26.8095217, "lon": 81.0116998 },
+    { "lat": 26.8091100, "lon": 81.0112709 },
+    { "lat": 26.8084036, "lon": 81.0104258 },
+    { "lat": 26.8082699, "lon": 81.0102536 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205213,
+  "bounds": {
+    "minlat": 26.8270935,
+    "minlon": 81.0119021,
+    "maxlat": 26.8272319,
+    "maxlon": 81.0119329
+  },
+  "geometry": [
+    { "lat": 26.8270935, "lon": 81.0119329 },
+    { "lat": 26.8272319, "lon": 81.0119021 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205215,
+  "bounds": {
+    "minlat": 26.8159009,
+    "minlon": 81.0136213,
+    "maxlat": 26.8177296,
+    "maxlon": 81.0142411
+  },
+  "geometry": [
+    { "lat": 26.8159009, "lon": 81.0142411 },
+    { "lat": 26.8177296, "lon": 81.0136213 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205216,
+  "bounds": {
+    "minlat": 26.7718345,
+    "minlon": 80.9715657,
+    "maxlat": 26.7723502,
+    "maxlon": 80.9750842
+  },
+  "geometry": [
+    { "lat": 26.7723502, "lon": 80.9750842 },
+    { "lat": 26.7722594, "lon": 80.9748627 },
+    { "lat": 26.7721294, "lon": 80.9743547 },
+    { "lat": 26.7720390, "lon": 80.9738200 },
+    { "lat": 26.7719248, "lon": 80.9726032 },
+    { "lat": 26.7718345, "lon": 80.9715657 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ फ्लाईओवर",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205219,
+  "bounds": {
+    "minlat": 26.7997613,
+    "minlon": 81.0027058,
+    "maxlat": 26.8042098,
+    "maxlon": 81.0063632
+  },
+  "geometry": [
+    { "lat": 26.7997613, "lon": 81.0027058 },
+    { "lat": 26.8014658, "lon": 81.0040633 },
+    { "lat": 26.8016846, "lon": 81.0042356 },
+    { "lat": 26.8040994, "lon": 81.0062713 },
+    { "lat": 26.8042098, "lon": 81.0063632 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Ahimamau Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205220,
+  "bounds": {
+    "minlat": 26.8159448,
+    "minlon": 81.0137474,
+    "maxlat": 26.8177537,
+    "maxlon": 81.0143574
+  },
+  "geometry": [
+    { "lat": 26.8177537, "lon": 81.0137474 },
+    { "lat": 26.8159448, "lon": 81.0143574 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205221,
+  "bounds": {
+    "minlat": 26.7748310,
+    "minlon": 80.9783115,
+    "maxlat": 26.7749638,
+    "maxlon": 80.9784557
+  },
+  "geometry": [
+    { "lat": 26.7749638, "lon": 80.9784557 },
+    { "lat": 26.7748310, "lon": 80.9783115 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205222,
+  "bounds": {
+    "minlat": 26.8299592,
+    "minlon": 81.0122105,
+    "maxlat": 26.8301910,
+    "maxlon": 81.0123338
+  },
+  "geometry": [
+    { "lat": 26.8301910, "lon": 81.0123338 },
+    { "lat": 26.8299592, "lon": 81.0122105 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205224,
+  "bounds": {
+    "minlat": 26.7789002,
+    "minlon": 80.9833611,
+    "maxlat": 26.7789782,
+    "maxlon": 80.9834908
+  },
+  "geometry": [
+    { "lat": 26.7789782, "lon": 80.9834908 },
+    { "lat": 26.7789002, "lon": 80.9833611 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205225,
+  "bounds": {
+    "minlat": 26.8081509,
+    "minlon": 81.0098544,
+    "maxlat": 26.8083739,
+    "maxlon": 81.0101323
+  },
+  "geometry": [
+    { "lat": 26.8081509, "lon": 81.0098544 },
+    { "lat": 26.8083739, "lon": 81.0101323 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205228,
+  "bounds": {
+    "minlat": 26.8271096,
+    "minlon": 81.0120459,
+    "maxlat": 26.8272481,
+    "maxlon": 81.0120794
+  },
+  "geometry": [
+    { "lat": 26.8272481, "lon": 81.0120459 },
+    { "lat": 26.8271096, "lon": 81.0120794 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205234,
+  "bounds": {
+    "minlat": 26.7749169,
+    "minlon": 80.9782205,
+    "maxlat": 26.7750406,
+    "maxlon": 80.9783569
+  },
+  "geometry": [
+    { "lat": 26.7749169, "lon": 80.9782205 },
+    { "lat": 26.7750406, "lon": 80.9783569 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205235,
+  "bounds": {
+    "minlat": 26.7789947,
+    "minlon": 80.9832774,
+    "maxlat": 26.7790756,
+    "maxlon": 80.9834221
+  },
+  "geometry": [
+    { "lat": 26.7789947, "lon": 80.9832774 },
+    { "lat": 26.7790756, "lon": 80.9834221 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205238,
+  "bounds": {
+    "minlat": 26.7719499,
+    "minlon": 80.9715663,
+    "maxlat": 26.7724719,
+    "maxlon": 80.9751185
+  },
+  "geometry": [
+    { "lat": 26.7719499, "lon": 80.9715663 },
+    { "lat": 26.7720342, "lon": 80.9725836 },
+    { "lat": 26.7721452, "lon": 80.9737969 },
+    { "lat": 26.7722578, "lon": 80.9744559 },
+    { "lat": 26.7724719, "lon": 80.9751185 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ फ्लाईओवर",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205241,
+  "bounds": {
+    "minlat": 26.8080329,
+    "minlon": 81.0099484,
+    "maxlat": 26.8082699,
+    "maxlon": 81.0102536
+  },
+  "geometry": [
+    { "lat": 26.8082699, "lon": 81.0102536 },
+    { "lat": 26.8080329, "lon": 81.0099484 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205243,
+  "bounds": {
+    "minlat": 26.7996852,
+    "minlon": 81.0027971,
+    "maxlat": 26.8041667,
+    "maxlon": 81.0064626
+  },
+  "geometry": [
+    { "lat": 26.8041667, "lon": 81.0064626 },
+    { "lat": 26.8032849, "lon": 81.0057226 },
+    { "lat": 26.8016565, "lon": 81.0043850 },
+    { "lat": 26.8014266, "lon": 81.0042020 },
+    { "lat": 26.7996852, "lon": 81.0027971 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Ahimamau Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205245,
+  "bounds": {
+    "minlat": 26.7790756,
+    "minlon": 80.9834221,
+    "maxlat": 26.7994935,
+    "maxlon": 81.0024925
+  },
+  "geometry": [
+    { "lat": 26.7790756, "lon": 80.9834221 },
+    { "lat": 26.7792224, "lon": 80.9836847 },
+    { "lat": 26.7801707, "lon": 80.9853788 },
+    { "lat": 26.7812094, "lon": 80.9872344 },
+    { "lat": 26.7816266, "lon": 80.9878876 },
+    { "lat": 26.7818934, "lon": 80.9882418 },
+    { "lat": 26.7822007, "lon": 80.9885533 },
+    { "lat": 26.7826335, "lon": 80.9888900 },
+    { "lat": 26.7847169, "lon": 80.9902440 },
+    { "lat": 26.7857820, "lon": 80.9909336 },
+    { "lat": 26.7864707, "lon": 80.9913795 },
+    { "lat": 26.7873542, "lon": 80.9919900 },
+    { "lat": 26.7878566, "lon": 80.9923869 },
+    { "lat": 26.7883183, "lon": 80.9927955 },
+    { "lat": 26.7884049, "lon": 80.9928695 },
+    { "lat": 26.7886117, "lon": 80.9930552 },
+    { "lat": 26.7888926, "lon": 80.9933038 },
+    { "lat": 26.7892896, "lon": 80.9937033 },
+    { "lat": 26.7898883, "lon": 80.9943514 },
+    { "lat": 26.7907584, "lon": 80.9953990 },
+    { "lat": 26.7911822, "lon": 80.9958336 },
+    { "lat": 26.7916061, "lon": 80.9962104 },
+    { "lat": 26.7937387, "lon": 80.9978509 },
+    { "lat": 26.7938455, "lon": 80.9979326 },
+    { "lat": 26.7941953, "lon": 80.9982002 },
+    { "lat": 26.7944421, "lon": 80.9983891 },
+    { "lat": 26.7957486, "lon": 80.9994289 },
+    { "lat": 26.7972423, "lon": 81.0006919 },
+    { "lat": 26.7988677, "lon": 81.0019926 },
+    { "lat": 26.7992395, "lon": 81.0022902 },
+    { "lat": 26.7994935, "lon": 81.0024925 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205246,
+  "bounds": {
+    "minlat": 26.7789782,
+    "minlon": 80.9834908,
+    "maxlat": 26.7994138,
+    "maxlon": 81.0025876
+  },
+  "geometry": [
+    { "lat": 26.7994138, "lon": 81.0025876 },
+    { "lat": 26.7991720, "lon": 81.0023830 },
+    { "lat": 26.7977446, "lon": 81.0012690 },
+    { "lat": 26.7971820, "lon": 81.0008180 },
+    { "lat": 26.7961514, "lon": 80.9999351 },
+    { "lat": 26.7954585, "lon": 80.9993489 },
+    { "lat": 26.7943771, "lon": 80.9984945 },
+    { "lat": 26.7926463, "lon": 80.9971607 },
+    { "lat": 26.7915569, "lon": 80.9963276 },
+    { "lat": 26.7911827, "lon": 80.9959972 },
+    { "lat": 26.7908624, "lon": 80.9956775 },
+    { "lat": 26.7898464, "lon": 80.9944874 },
+    { "lat": 26.7893201, "lon": 80.9939049 },
+    { "lat": 26.7887636, "lon": 80.9933436 },
+    { "lat": 26.7887227, "lon": 80.9933075 },
+    { "lat": 26.7884991, "lon": 80.9931102 },
+    { "lat": 26.7884120, "lon": 80.9930334 },
+    { "lat": 26.7879199, "lon": 80.9925993 },
+    { "lat": 26.7875172, "lon": 80.9922689 },
+    { "lat": 26.7866577, "lon": 80.9916454 },
+    { "lat": 26.7844344, "lon": 80.9902063 },
+    { "lat": 26.7826896, "lon": 80.9890733 },
+    { "lat": 26.7823532, "lon": 80.9888322 },
+    { "lat": 26.7820728, "lon": 80.9885885 },
+    { "lat": 26.7817432, "lon": 80.9882468 },
+    { "lat": 26.7815808, "lon": 80.9880336 },
+    { "lat": 26.7815559, "lon": 80.9880009 },
+    { "lat": 26.7814795, "lon": 80.9879005 },
+    { "lat": 26.7814314, "lon": 80.9878374 },
+    { "lat": 26.7809605, "lon": 80.9870109 },
+    { "lat": 26.7791371, "lon": 80.9837551 },
+    { "lat": 26.7789782, "lon": 80.9834908 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205250,
+  "bounds": {
+    "minlat": 26.7710236,
+    "minlon": 80.9617542,
+    "maxlat": 26.7718114,
+    "maxlon": 80.9712996
+  },
+  "geometry": [
+    { "lat": 26.7718114, "lon": 80.9712996 },
+    { "lat": 26.7716663, "lon": 80.9694963 },
+    { "lat": 26.7713944, "lon": 80.9662624 },
+    { "lat": 26.7712786, "lon": 80.9648844 },
+    { "lat": 26.7710498, "lon": 80.9622039 },
+    { "lat": 26.7710236, "lon": 80.9617542 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205254,
+  "bounds": {
+    "minlat": 26.7711340,
+    "minlon": 80.9617502,
+    "maxlat": 26.7719376,
+    "maxlon": 80.9714185
+  },
+  "geometry": [
+    { "lat": 26.7711340, "lon": 80.9617502 },
+    { "lat": 26.7711574, "lon": 80.9621587 },
+    { "lat": 26.7712270, "lon": 80.9629450 },
+    { "lat": 26.7715455, "lon": 80.9667334 },
+    { "lat": 26.7717773, "lon": 80.9694857 },
+    { "lat": 26.7719376, "lon": 80.9714185 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205261,
+  "bounds": {
+    "minlat": 26.8044566,
+    "minlon": 81.0065685,
+    "maxlat": 26.8081509,
+    "maxlon": 81.0098544
+  },
+  "geometry": [
+    { "lat": 26.8044566, "lon": 81.0065685 },
+    { "lat": 26.8058935, "lon": 81.0077640 },
+    { "lat": 26.8061875, "lon": 81.0080086 },
+    { "lat": 26.8067931, "lon": 81.0085007 },
+    { "lat": 26.8074002, "lon": 81.0090367 },
+    { "lat": 26.8080296, "lon": 81.0097032 },
+    { "lat": 26.8081509, "lon": 81.0098544 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205262,
+  "bounds": {
+    "minlat": 26.7749638,
+    "minlon": 80.9784557,
+    "maxlat": 26.7789002,
+    "maxlon": 80.9833611
+  },
+  "geometry": [
+    { "lat": 26.7789002, "lon": 80.9833611 },
+    { "lat": 26.7787111, "lon": 80.9830467 },
+    { "lat": 26.7781258, "lon": 80.9821298 },
+    { "lat": 26.7774888, "lon": 80.9812932 },
+    { "lat": 26.7768474, "lon": 80.9805220 },
+    { "lat": 26.7763644, "lon": 80.9799910 },
+    { "lat": 26.7752797, "lon": 80.9787987 },
+    { "lat": 26.7749638, "lon": 80.9784557 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205263,
+  "bounds": {
+    "minlat": 26.8177296,
+    "minlon": 81.0119329,
+    "maxlat": 26.8270935,
+    "maxlon": 81.0136213
+  },
+  "geometry": [
+    { "lat": 26.8177296, "lon": 81.0136213 },
+    { "lat": 26.8184618, "lon": 81.0133810 },
+    { "lat": 26.8195751, "lon": 81.0130135 },
+    { "lat": 26.8199021, "lon": 81.0129429 },
+    { "lat": 26.8200449, "lon": 81.0129120 },
+    { "lat": 26.8205149, "lon": 81.0128104 },
+    { "lat": 26.8212568, "lon": 81.0127123 },
+    { "lat": 26.8246366, "lon": 81.0123799 },
+    { "lat": 26.8256796, "lon": 81.0122521 },
+    { "lat": 26.8270935, "lon": 81.0119329 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205264,
+  "bounds": {
+    "minlat": 26.8177537,
+    "minlon": 81.0120794,
+    "maxlat": 26.8271096,
+    "maxlon": 81.0137474
+  },
+  "geometry": [
+    { "lat": 26.8271096, "lon": 81.0120794 },
+    { "lat": 26.8256918, "lon": 81.0124009 },
+    { "lat": 26.8246628, "lon": 81.0125272 },
+    { "lat": 26.8212906, "lon": 81.0128386 },
+    { "lat": 26.8205470, "lon": 81.0129297 },
+    { "lat": 26.8204843, "lon": 81.0129422 },
+    { "lat": 26.8202383, "lon": 81.0129912 },
+    { "lat": 26.8200806, "lon": 81.0130227 },
+    { "lat": 26.8196155, "lon": 81.0131463 },
+    { "lat": 26.8177537, "lon": 81.0137474 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205265,
+  "bounds": {
+    "minlat": 26.8272481,
+    "minlon": 81.0118583,
+    "maxlat": 26.8299592,
+    "maxlon": 81.0122105
+  },
+  "geometry": [
+    { "lat": 26.8299592, "lon": 81.0122105 },
+    { "lat": 26.8297808, "lon": 81.0121321 },
+    { "lat": 26.8294089, "lon": 81.0120014 },
+    { "lat": 26.8291301, "lon": 81.0119278 },
+    { "lat": 26.8288496, "lon": 81.0118804 },
+    { "lat": 26.8286246, "lon": 81.0118583 },
+    { "lat": 26.8283825, "lon": 81.0118609 },
+    { "lat": 26.8280225, "lon": 81.0118929 },
+    { "lat": 26.8277630, "lon": 81.0119355 },
+    { "lat": 26.8272481, "lon": 81.0120459 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205266,
+  "bounds": {
+    "minlat": 26.8272319,
+    "minlon": 81.0117129,
+    "maxlat": 26.8300140,
+    "maxlon": 81.0120844
+  },
+  "geometry": [
+    { "lat": 26.8272319, "lon": 81.0119021 },
+    { "lat": 26.8277427, "lon": 81.0117906 },
+    { "lat": 26.8280140, "lon": 81.0117421 },
+    { "lat": 26.8281783, "lon": 81.0117246 },
+    { "lat": 26.8283988, "lon": 81.0117129 },
+    { "lat": 26.8286262, "lon": 81.0117144 },
+    { "lat": 26.8288634, "lon": 81.0117416 },
+    { "lat": 26.8288704, "lon": 81.0117436 },
+    { "lat": 26.8291568, "lon": 81.0117857 },
+    { "lat": 26.8294414, "lon": 81.0118620 },
+    { "lat": 26.8298076, "lon": 81.0119971 },
+    { "lat": 26.8300140, "lon": 81.0120844 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205267,
+  "bounds": {
+    "minlat": 26.8044303,
+    "minlon": 81.0066892,
+    "maxlat": 26.8080329,
+    "maxlon": 81.0099484
+  },
+  "geometry": [
+    { "lat": 26.8080329, "lon": 81.0099484 },
+    { "lat": 26.8078353, "lon": 81.0096939 },
+    { "lat": 26.8072829, "lon": 81.0091315 },
+    { "lat": 26.8067440, "lon": 81.0086357 },
+    { "lat": 26.8065087, "lon": 81.0084464 },
+    { "lat": 26.8061261, "lon": 81.0081385 },
+    { "lat": 26.8044303, "lon": 81.0066892 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205269,
+  "bounds": {
+    "minlat": 26.7726163,
+    "minlon": 80.9754193,
+    "maxlat": 26.7749169,
+    "maxlon": 80.9782205
+  },
+  "geometry": [
+    { "lat": 26.7726163, "lon": 80.9754193 },
+    { "lat": 26.7727320, "lon": 80.9756603 },
+    { "lat": 26.7730730, "lon": 80.9761897 },
+    { "lat": 26.7733807, "lon": 80.9765538 },
+    { "lat": 26.7746748, "lon": 80.9779536 },
+    { "lat": 26.7749169, "lon": 80.9782205 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205270,
+  "bounds": {
+    "minlat": 26.7750406,
+    "minlon": 80.9783569,
+    "maxlat": 26.7789947,
+    "maxlon": 80.9832774
+  },
+  "geometry": [
+    { "lat": 26.7750406, "lon": 80.9783569 },
+    { "lat": 26.7756787, "lon": 80.9790603 },
+    { "lat": 26.7766651, "lon": 80.9801421 },
+    { "lat": 26.7769839, "lon": 80.9804938 },
+    { "lat": 26.7775484, "lon": 80.9811795 },
+    { "lat": 26.7779401, "lon": 80.9816875 },
+    { "lat": 26.7784603, "lon": 80.9824372 },
+    { "lat": 26.7789947, "lon": 80.9832774 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205274,
+  "bounds": {
+    "minlat": 26.7724058,
+    "minlon": 80.9752198,
+    "maxlat": 26.7748310,
+    "maxlon": 80.9783115
+  },
+  "geometry": [
+    { "lat": 26.7748310, "lon": 80.9783115 },
+    { "lat": 26.7735975, "lon": 80.9769723 },
+    { "lat": 26.7729461, "lon": 80.9762092 },
+    { "lat": 26.7727479, "lon": 80.9759197 },
+    { "lat": 26.7725369, "lon": 80.9755395 },
+    { "lat": 26.7724058, "lon": 80.9752198 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205316,
+  "bounds": {
+    "minlat": 26.7994138,
+    "minlon": 81.0025876,
+    "maxlat": 26.8044303,
+    "maxlon": 81.0066892
+  },
+  "geometry": [
+    { "lat": 26.8044303, "lon": 81.0066892 },
+    { "lat": 26.8040049, "lon": 81.0064360 },
+    { "lat": 26.8015815, "lon": 81.0044105 },
+    { "lat": 26.8014999, "lon": 81.0043480 },
+    { "lat": 26.8002131, "lon": 81.0033599 },
+    { "lat": 26.7996347, "lon": 81.0028806 },
+    { "lat": 26.7994138, "lon": 81.0025876 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "lanes": "1",
+    "motorroad": "no",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 209205319,
+  "bounds": {
+    "minlat": 26.7994935,
+    "minlon": 81.0024925,
+    "maxlat": 26.8044566,
+    "maxlon": 81.0065685
+  },
+  "geometry": [
+    { "lat": 26.7994935, "lon": 81.0024925 },
+    { "lat": 26.7998821, "lon": 81.0025606 },
+    { "lat": 26.8006142, "lon": 81.0031597 },
+    { "lat": 26.8010242, "lon": 81.0034982 },
+    { "lat": 26.8015689, "lon": 81.0039394 },
+    { "lat": 26.8016467, "lon": 81.0040062 },
+    { "lat": 26.8018376, "lon": 81.0041809 },
+    { "lat": 26.8041801, "lon": 81.0061708 },
+    { "lat": 26.8044566, "lon": 81.0065685 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "lanes": "1",
+    "motorroad": "no",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 508141076,
+  "bounds": {
+    "minlat": 26.8140283,
+    "minlon": 80.9620162,
+    "maxlat": 26.8284868,
+    "maxlon": 80.9731370
+  },
+  "geometry": [
+    { "lat": 26.8284868, "lon": 80.9620162 },
+    { "lat": 26.8274442, "lon": 80.9625577 },
+    { "lat": 26.8273502, "lon": 80.9626065 },
+    { "lat": 26.8269198, "lon": 80.9628578 },
+    { "lat": 26.8264961, "lon": 80.9633010 },
+    { "lat": 26.8262270, "lon": 80.9635938 },
+    { "lat": 26.8258819, "lon": 80.9639693 },
+    { "lat": 26.8249920, "lon": 80.9648886 },
+    { "lat": 26.8245570, "lon": 80.9653485 },
+    { "lat": 26.8236048, "lon": 80.9663494 },
+    { "lat": 26.8231281, "lon": 80.9668506 },
+    { "lat": 26.8225385, "lon": 80.9674761 },
+    { "lat": 26.8220296, "lon": 80.9679132 },
+    { "lat": 26.8215184, "lon": 80.9682925 },
+    { "lat": 26.8201957, "lon": 80.9690261 },
+    { "lat": 26.8181600, "lon": 80.9700511 },
+    { "lat": 26.8160660, "lon": 80.9710459 },
+    { "lat": 26.8154943, "lon": 80.9713423 },
+    { "lat": 26.8151513, "lon": 80.9715935 },
+    { "lat": 26.8149226, "lon": 80.9718498 },
+    { "lat": 26.8140283, "lon": 80.9731370 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Sultanpur Road",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 510239109,
+  "bounds": {
+    "minlat": 26.8013131,
+    "minlon": 81.0058462,
+    "maxlat": 26.8036396,
+    "maxlon": 81.0066149
+  },
+  "geometry": [
+    { "lat": 26.8013131, "lon": 81.0058462 },
+    { "lat": 26.8018632, "lon": 81.0061240 },
+    { "lat": 26.8025551, "lon": 81.0065532 },
+    { "lat": 26.8027778, "lon": 81.0066149 },
+    { "lat": 26.8032207, "lon": 81.0066015 },
+    { "lat": 26.8036396, "lon": 81.0065773 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 510239110,
+  "bounds": {
+    "minlat": 26.8014589,
+    "minlon": 81.0046168,
+    "maxlat": 26.8036396,
+    "maxlon": 81.0065773
+  },
+  "geometry": [
+    { "lat": 26.8036396, "lon": 81.0065773 },
+    { "lat": 26.8036181, "lon": 81.0064244 },
+    { "lat": 26.8015440, "lon": 81.0046882 },
+    { "lat": 26.8014589, "lon": 81.0046168 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 510239112,
+  "bounds": {
+    "minlat": 26.8078397,
+    "minlon": 81.0104680,
+    "maxlat": 26.8150572,
+    "maxlon": 81.0152807
+  },
+  "geometry": [
+    { "lat": 26.8147996, "lon": 81.0150777 },
+    { "lat": 26.8149472, "lon": 81.0150650 },
+    { "lat": 26.8150023, "lon": 81.0150610 },
+    { "lat": 26.8150363, "lon": 81.0150758 },
+    { "lat": 26.8150539, "lon": 81.0151059 },
+    { "lat": 26.8150572, "lon": 81.0151378 },
+    { "lat": 26.8150452, "lon": 81.0152151 },
+    { "lat": 26.8150274, "lon": 81.0152350 },
+    { "lat": 26.8150016, "lon": 81.0152486 },
+    { "lat": 26.8149594, "lon": 81.0152582 },
+    { "lat": 26.8148025, "lon": 81.0152754 },
+    { "lat": 26.8147370, "lon": 81.0152760 },
+    { "lat": 26.8142452, "lon": 81.0152807 },
+    { "lat": 26.8137204, "lon": 81.0152087 },
+    { "lat": 26.8133326, "lon": 81.0151067 },
+    { "lat": 26.8129639, "lon": 81.0149595 },
+    { "lat": 26.8127799, "lon": 81.0148595 },
+    { "lat": 26.8121788, "lon": 81.0144952 },
+    { "lat": 26.8117151, "lon": 81.0141290 },
+    { "lat": 26.8109564, "lon": 81.0135201 },
+    { "lat": 26.8108150, "lon": 81.0133934 },
+    { "lat": 26.8101560, "lon": 81.0128966 },
+    { "lat": 26.8097809, "lon": 81.0126040 },
+    { "lat": 26.8096437, "lon": 81.0124969 },
+    { "lat": 26.8092894, "lon": 81.0121590 },
+    { "lat": 26.8088824, "lon": 81.0117567 },
+    { "lat": 26.8088093, "lon": 81.0116663 },
+    { "lat": 26.8078996, "lon": 81.0105421 },
+    { "lat": 26.8078397, "lon": 81.0104680 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 510239113,
+  "bounds": {
+    "minlat": 26.8079422,
+    "minlon": 81.0103660,
+    "maxlat": 26.8110763,
+    "maxlon": 81.0133770
+  },
+  "geometry": [
+    { "lat": 26.8079422, "lon": 81.0103660 },
+    { "lat": 26.8086789, "lon": 81.0112604 },
+    { "lat": 26.8091434, "lon": 81.0117620 },
+    { "lat": 26.8096030, "lon": 81.0122153 },
+    { "lat": 26.8104887, "lon": 81.0129046 },
+    { "lat": 26.8109195, "lon": 81.0132509 },
+    { "lat": 26.8110763, "lon": 81.0133770 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 510242066,
+  "bounds": {
+    "minlat": 26.8098492,
+    "minlon": 80.9734628,
+    "maxlat": 26.8137683,
+    "maxlon": 80.9820055
+  },
+  "geometry": [
+    { "lat": 26.8098492, "lon": 80.9820055 },
+    { "lat": 26.8101009, "lon": 80.9813967 },
+    { "lat": 26.8111303, "lon": 80.9790605 },
+    { "lat": 26.8117886, "lon": 80.9775478 },
+    { "lat": 26.8125929, "lon": 80.9756434 },
+    { "lat": 26.8128084, "lon": 80.9751230 },
+    { "lat": 26.8132321, "lon": 80.9743077 },
+    { "lat": 26.8137683, "lon": 80.9734628 }
+  ],
+  "tags": {
+    "alt_name": "Sultanpur Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Arjungunj-Cantonment Flyover",
+    "oneway": "yes",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 510242076,
+  "bounds": {
+    "minlat": 26.8099369,
+    "minlon": 80.9735256,
+    "maxlat": 26.8138264,
+    "maxlon": 80.9820413
+  },
+  "geometry": [
+    { "lat": 26.8138264, "lon": 80.9735256 },
+    { "lat": 26.8133068, "lon": 80.9743519 },
+    { "lat": 26.8130310, "lon": 80.9748816 },
+    { "lat": 26.8128467, "lon": 80.9752598 },
+    { "lat": 26.8126890, "lon": 80.9756543 },
+    { "lat": 26.8120854, "lon": 80.9770408 },
+    { "lat": 26.8116302, "lon": 80.9781075 },
+    { "lat": 26.8111997, "lon": 80.9790981 },
+    { "lat": 26.8099369, "lon": 80.9820413 }
+  ],
+  "tags": {
+    "alt_name": "Sultanpur Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Arjungunj-Cantonment Flyover",
+    "oneway": "yes",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 510242079,
+  "bounds": {
+    "minlat": 26.8020386,
+    "minlon": 80.9859296,
+    "maxlat": 26.8088229,
+    "maxlon": 81.0016479
+  },
+  "geometry": [
+    { "lat": 26.8020386, "lon": 81.0016479 },
+    { "lat": 26.8022819, "lon": 81.0005836 },
+    { "lat": 26.8023361, "lon": 81.0004059 },
+    { "lat": 26.8023760, "lon": 81.0002748 },
+    { "lat": 26.8024923, "lon": 81.0000001 },
+    { "lat": 26.8027939, "lon": 80.9992437 },
+    { "lat": 26.8029170, "lon": 80.9989297 },
+    { "lat": 26.8030254, "lon": 80.9986600 },
+    { "lat": 26.8031462, "lon": 80.9983592 },
+    { "lat": 26.8032663, "lon": 80.9980646 },
+    { "lat": 26.8035830, "lon": 80.9973181 },
+    { "lat": 26.8038814, "lon": 80.9965834 },
+    { "lat": 26.8043029, "lon": 80.9954999 },
+    { "lat": 26.8043930, "lon": 80.9952682 },
+    { "lat": 26.8044764, "lon": 80.9950398 },
+    { "lat": 26.8045963, "lon": 80.9947833 },
+    { "lat": 26.8047319, "lon": 80.9945457 },
+    { "lat": 26.8049766, "lon": 80.9941468 },
+    { "lat": 26.8055970, "lon": 80.9931481 },
+    { "lat": 26.8056685, "lon": 80.9930293 },
+    { "lat": 26.8059018, "lon": 80.9926808 },
+    { "lat": 26.8063132, "lon": 80.9920229 },
+    { "lat": 26.8064801, "lon": 80.9917422 },
+    { "lat": 26.8066022, "lon": 80.9915368 },
+    { "lat": 26.8072230, "lon": 80.9905357 },
+    { "lat": 26.8072432, "lon": 80.9905012 },
+    { "lat": 26.8074313, "lon": 80.9902001 },
+    { "lat": 26.8076312, "lon": 80.9898803 },
+    { "lat": 26.8081647, "lon": 80.9890265 },
+    { "lat": 26.8081912, "lon": 80.9889696 },
+    { "lat": 26.8083217, "lon": 80.9886899 },
+    { "lat": 26.8085138, "lon": 80.9880850 },
+    { "lat": 26.8087006, "lon": 80.9874966 },
+    { "lat": 26.8087387, "lon": 80.9871926 },
+    { "lat": 26.8087554, "lon": 80.9869062 },
+    { "lat": 26.8087928, "lon": 80.9862714 },
+    { "lat": 26.8088229, "lon": 80.9859296 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Sultanpur Road",
+    "oneway": "yes",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 688626758,
+  "bounds": {
+    "minlat": 26.7797783,
+    "minlon": 81.0039394,
+    "maxlat": 26.8015689,
+    "maxlon": 81.0550395
+  },
+  "geometry": [
+    { "lat": 26.7797783, "lon": 81.0550395 },
+    { "lat": 26.7800369, "lon": 81.0530359 },
+    { "lat": 26.7802332, "lon": 81.0515928 },
+    { "lat": 26.7804570, "lon": 81.0494549 },
+    { "lat": 26.7804659, "lon": 81.0493702 },
+    { "lat": 26.7805373, "lon": 81.0486880 },
+    { "lat": 26.7806582, "lon": 81.0478836 },
+    { "lat": 26.7807121, "lon": 81.0475722 },
+    { "lat": 26.7808390, "lon": 81.0470813 },
+    { "lat": 26.7809401, "lon": 81.0467807 },
+    { "lat": 26.7810330, "lon": 81.0465047 },
+    { "lat": 26.7812557, "lon": 81.0460326 },
+    { "lat": 26.7814760, "lon": 81.0455927 },
+    { "lat": 26.7817011, "lon": 81.0451958 },
+    { "lat": 26.7821943, "lon": 81.0444635 },
+    { "lat": 26.7833533, "lon": 81.0429345 },
+    { "lat": 26.7835951, "lon": 81.0426155 },
+    { "lat": 26.7839566, "lon": 81.0420629 },
+    { "lat": 26.7840527, "lon": 81.0418307 },
+    { "lat": 26.7841673, "lon": 81.0413790 },
+    { "lat": 26.7842679, "lon": 81.0408613 },
+    { "lat": 26.7846246, "lon": 81.0388430 },
+    { "lat": 26.7846486, "lon": 81.0387075 },
+    { "lat": 26.7850389, "lon": 81.0365215 },
+    { "lat": 26.7852803, "lon": 81.0352801 },
+    { "lat": 26.7853858, "lon": 81.0347379 },
+    { "lat": 26.7854484, "lon": 81.0344160 },
+    { "lat": 26.7860075, "lon": 81.0313330 },
+    { "lat": 26.7863681, "lon": 81.0294660 },
+    { "lat": 26.7864205, "lon": 81.0292098 },
+    { "lat": 26.7865043, "lon": 81.0289335 },
+    { "lat": 26.7865857, "lon": 81.0287216 },
+    { "lat": 26.7866958, "lon": 81.0284695 },
+    { "lat": 26.7868020, "lon": 81.0282514 },
+    { "lat": 26.7868946, "lon": 81.0280752 },
+    { "lat": 26.7871125, "lon": 81.0277131 },
+    { "lat": 26.7876202, "lon": 81.0269436 },
+    { "lat": 26.7877230, "lon": 81.0267878 },
+    { "lat": 26.7882977, "lon": 81.0258383 },
+    { "lat": 26.7887837, "lon": 81.0249263 },
+    { "lat": 26.7888789, "lon": 81.0247342 },
+    { "lat": 26.7889251, "lon": 81.0246509 },
+    { "lat": 26.7897650, "lon": 81.0229904 },
+    { "lat": 26.7905399, "lon": 81.0214536 },
+    { "lat": 26.7907613, "lon": 81.0210145 },
+    { "lat": 26.7908167, "lon": 81.0209047 },
+    { "lat": 26.7913097, "lon": 81.0199267 },
+    { "lat": 26.7919634, "lon": 81.0186526 },
+    { "lat": 26.7923632, "lon": 81.0179579 },
+    { "lat": 26.7927415, "lon": 81.0173276 },
+    { "lat": 26.7929669, "lon": 81.0169870 },
+    { "lat": 26.7932084, "lon": 81.0166222 },
+    { "lat": 26.7935554, "lon": 81.0161806 },
+    { "lat": 26.7945060, "lon": 81.0147460 },
+    { "lat": 26.7957345, "lon": 81.0129648 },
+    { "lat": 26.7957834, "lon": 81.0128939 },
+    { "lat": 26.7959360, "lon": 81.0126735 },
+    { "lat": 26.7964263, "lon": 81.0119655 },
+    { "lat": 26.7965018, "lon": 81.0118565 },
+    { "lat": 26.7965291, "lon": 81.0118170 },
+    { "lat": 26.7968916, "lon": 81.0113598 },
+    { "lat": 26.7969481, "lon": 81.0112886 },
+    { "lat": 26.7978567, "lon": 81.0102613 },
+    { "lat": 26.7983755, "lon": 81.0096967 },
+    { "lat": 26.7987386, "lon": 81.0093015 },
+    { "lat": 26.7988622, "lon": 81.0091670 },
+    { "lat": 26.7990543, "lon": 81.0089527 },
+    { "lat": 26.7992215, "lon": 81.0087661 },
+    { "lat": 26.7997524, "lon": 81.0081754 },
+    { "lat": 26.8003011, "lon": 81.0075818 },
+    { "lat": 26.8003173, "lon": 81.0075603 },
+    { "lat": 26.8004639, "lon": 81.0073659 },
+    { "lat": 26.8006703, "lon": 81.0070749 },
+    { "lat": 26.8006861, "lon": 81.0070527 },
+    { "lat": 26.8007093, "lon": 81.0070199 },
+    { "lat": 26.8009056, "lon": 81.0066685 },
+    { "lat": 26.8011139, "lon": 81.0061643 },
+    { "lat": 26.8011424, "lon": 81.0060704 },
+    { "lat": 26.8012025, "lon": 81.0058719 },
+    { "lat": 26.8013030, "lon": 81.0054320 },
+    { "lat": 26.8014491, "lon": 81.0046810 },
+    { "lat": 26.8014589, "lon": 81.0046168 },
+    { "lat": 26.8014999, "lon": 81.0043480 },
+    { "lat": 26.8015537, "lon": 81.0040406 },
+    { "lat": 26.8015689, "lon": 81.0039394 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "motorroad": "no",
+    "name": "Sultanpur Road",
+    "oneway": "yes",
+    "ref": "NH731",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 700304178,
+  "bounds": {
+    "minlat": 26.7825491,
+    "minlon": 80.9900582,
+    "maxlat": 26.7860786,
+    "maxlon": 80.9937897
+  },
+  "geometry": [
+    { "lat": 26.7851160, "lon": 80.9937897 },
+    { "lat": 26.7860786, "lon": 80.9922206 },
+    { "lat": 26.7833462, "lon": 80.9902961 },
+    { "lat": 26.7829049, "lon": 80.9900582 },
+    { "lat": 26.7827315, "lon": 80.9903589 },
+    { "lat": 26.7825491, "lon": 80.9906999 },
+    { "lat": 26.7847275, "lon": 80.9921559 },
+    { "lat": 26.7841675, "lon": 80.9931121 },
+    { "lat": 26.7851160, "lon": 80.9937897 }
+  ],
+  "tags": {
+    "addr:city": "Lucknow",
+    "addr:postcode": "226030",
+    "addr:street": "Shaheed Path",
+    "building": "yes",
+    "name": "Lulu Mall, Lucknow",
+    "name:hi": "लुलु मॉल, लखनऊ",
+    "operator": "Lulu Group International",
+    "phone": "+91 522 353 9001",
+    "shop": "mall",
+    "website": "https://lucknow.lulumall.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 734302893,
+  "bounds": {
+    "minlat": 26.7717373,
+    "minlon": 80.9711060,
+    "maxlat": 26.7718114,
+    "maxlon": 80.9712996
+  },
+  "geometry": [
+    { "lat": 26.7718114, "lon": 80.9712996 },
+    { "lat": 26.7717373, "lon": 80.9711060 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 877709742,
+  "bounds": {
+    "minlat": 26.8155907,
+    "minlon": 81.0144679,
+    "maxlat": 26.8156071,
+    "maxlon": 81.0145641
+  },
+  "geometry": [
+    { "lat": 26.8155907, "lon": 81.0144679 },
+    { "lat": 26.8156071, "lon": 81.0145641 }
+  ],
+  "tags": {
+    "highway": "trunk_link"
+  }
+},
+{
+  "type": "way",
+  "id": 877709744,
+  "bounds": {
+    "minlat": 26.8116929,
+    "minlon": 81.0132776,
+    "maxlat": 26.8118672,
+    "maxlon": 81.0135627
+  },
+  "geometry": [
+    { "lat": 26.8118672, "lon": 81.0132776 },
+    { "lat": 26.8116929, "lon": 81.0135627 }
+  ],
+  "tags": {
+    "highway": "secondary_link"
+  }
+},
+{
+  "type": "way",
+  "id": 877709745,
+  "bounds": {
+    "minlat": 26.8115919,
+    "minlon": 81.0135627,
+    "maxlat": 26.8116929,
+    "maxlon": 81.0137357
+  },
+  "geometry": [
+    { "lat": 26.8116929, "lon": 81.0135627 },
+    { "lat": 26.8115919, "lon": 81.0137357 }
+  ],
+  "tags": {
+    "highway": "secondary_link"
+  }
+},
+{
+  "type": "way",
+  "id": 877709746,
+  "bounds": {
+    "minlat": 26.8118672,
+    "minlon": 81.0130852,
+    "maxlat": 26.8119848,
+    "maxlon": 81.0132776
+  },
+  "geometry": [
+    { "lat": 26.8119848, "lon": 81.0130852 },
+    { "lat": 26.8118672, "lon": 81.0132776 }
+  ],
+  "tags": {
+    "highway": "secondary_link"
+  }
+},
+{
+  "type": "way",
+  "id": 877709751,
+  "bounds": {
+    "minlat": 26.7719376,
+    "minlon": 80.9710396,
+    "maxlat": 26.7719862,
+    "maxlon": 80.9714185
+  },
+  "geometry": [
+    { "lat": 26.7719862, "lon": 80.9710396 },
+    { "lat": 26.7719376, "lon": 80.9714185 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 976034925,
+  "bounds": {
+    "minlat": 26.8038426,
+    "minlon": 81.0132509,
+    "maxlat": 26.8109195,
+    "maxlon": 81.0202921
+  },
+  "geometry": [
+    { "lat": 26.8038426, "lon": 81.0202759 },
+    { "lat": 26.8039843, "lon": 81.0202921 },
+    { "lat": 26.8043342, "lon": 81.0201265 },
+    { "lat": 26.8060897, "lon": 81.0192715 },
+    { "lat": 26.8061983, "lon": 81.0192005 },
+    { "lat": 26.8063461, "lon": 81.0190451 },
+    { "lat": 26.8071997, "lon": 81.0179434 },
+    { "lat": 26.8081347, "lon": 81.0168046 },
+    { "lat": 26.8086263, "lon": 81.0161591 },
+    { "lat": 26.8088840, "lon": 81.0158485 },
+    { "lat": 26.8089582, "lon": 81.0157591 },
+    { "lat": 26.8090713, "lon": 81.0156242 },
+    { "lat": 26.8095434, "lon": 81.0150608 },
+    { "lat": 26.8100150, "lon": 81.0144540 },
+    { "lat": 26.8104402, "lon": 81.0139070 },
+    { "lat": 26.8105266, "lon": 81.0137961 },
+    { "lat": 26.8105528, "lon": 81.0137625 },
+    { "lat": 26.8107176, "lon": 81.0135408 },
+    { "lat": 26.8108150, "lon": 81.0133934 },
+    { "lat": 26.8109195, "lon": 81.0132509 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 976034926,
+  "bounds": {
+    "minlat": 26.8041103,
+    "minlon": 81.0133770,
+    "maxlat": 26.8110763,
+    "maxlon": 81.0205155
+  },
+  "geometry": [
+    { "lat": 26.8110763, "lon": 81.0133770 },
+    { "lat": 26.8109564, "lon": 81.0135201 },
+    { "lat": 26.8108544, "lon": 81.0136387 },
+    { "lat": 26.8104288, "lon": 81.0141284 },
+    { "lat": 26.8102774, "lon": 81.0143207 },
+    { "lat": 26.8090314, "lon": 81.0159039 },
+    { "lat": 26.8087264, "lon": 81.0162913 },
+    { "lat": 26.8082038, "lon": 81.0169346 },
+    { "lat": 26.8077649, "lon": 81.0174749 },
+    { "lat": 26.8067997, "lon": 81.0187054 },
+    { "lat": 26.8066891, "lon": 81.0188448 },
+    { "lat": 26.8063044, "lon": 81.0193298 },
+    { "lat": 26.8062829, "lon": 81.0193569 },
+    { "lat": 26.8061347, "lon": 81.0194463 },
+    { "lat": 26.8041623, "lon": 81.0204043 },
+    { "lat": 26.8041103, "lon": 81.0205155 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 976261606,
+  "bounds": {
+    "minlat": 26.7988150,
+    "minlon": 81.0034899,
+    "maxlat": 26.7997464,
+    "maxlon": 81.0044746
+  },
+  "geometry": [
+    { "lat": 26.7994585, "lon": 81.0044746 },
+    { "lat": 26.7997464, "lon": 81.0039996 },
+    { "lat": 26.7991574, "lon": 81.0035302 },
+    { "lat": 26.7991047, "lon": 81.0034899 },
+    { "lat": 26.7988150, "lon": 81.0039379 },
+    { "lat": 26.7994585, "lon": 81.0044746 }
+  ],
+  "tags": {
+    "building": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1072613548,
+  "bounds": {
+    "minlat": 26.8108747,
+    "minlon": 81.0187258,
+    "maxlat": 26.8120845,
+    "maxlon": 81.0202294
+  },
+  "geometry": [
+    { "lat": 26.8120401, "lon": 81.0191822 },
+    { "lat": 26.8119471, "lon": 81.0189913 },
+    { "lat": 26.8118094, "lon": 81.0188375 },
+    { "lat": 26.8116525, "lon": 81.0187505 },
+    { "lat": 26.8114911, "lon": 81.0187258 },
+    { "lat": 26.8112917, "lon": 81.0187543 },
+    { "lat": 26.8111304, "lon": 81.0188358 },
+    { "lat": 26.8109825, "lon": 81.0190191 },
+    { "lat": 26.8108969, "lon": 81.0192526 },
+    { "lat": 26.8108747, "lon": 81.0194862 },
+    { "lat": 26.8109158, "lon": 81.0197198 },
+    { "lat": 26.8110043, "lon": 81.0199569 },
+    { "lat": 26.8111464, "lon": 81.0201162 },
+    { "lat": 26.8113549, "lon": 81.0202294 },
+    { "lat": 26.8116139, "lon": 81.0202153 },
+    { "lat": 26.8118097, "lon": 81.0201268 },
+    { "lat": 26.8119645, "lon": 81.0199534 },
+    { "lat": 26.8120561, "lon": 81.0196950 },
+    { "lat": 26.8120845, "lon": 81.0194366 },
+    { "lat": 26.8120401, "lon": 81.0191822 }
+  ],
+  "tags": {
+    "leisure": "pitch",
+    "name": "Ekana Cricket Academy",
+    "sport": "cricket"
+  }
+},
+{
+  "type": "way",
+  "id": 1108297857,
+  "bounds": {
+    "minlat": 26.8070097,
+    "minlon": 81.0109855,
+    "maxlat": 26.8105029,
+    "maxlon": 81.0146076
+  },
+  "geometry": [
+    { "lat": 26.8079136, "lon": 81.0109855 },
+    { "lat": 26.8105029, "lon": 81.0134574 },
+    { "lat": 26.8096296, "lon": 81.0146076 },
+    { "lat": 26.8070097, "lon": 81.0120841 },
+    { "lat": 26.8079136, "lon": 81.0109855 }
+  ],
+  "tags": {
+    "addr:city": "Lucknow",
+    "addr:postcode": "226010",
+    "addr:street": "Shaheed Path",
+    "landuse": "retail",
+    "name": "Phoenix Palassio",
+    "phone": "+91 522 666 7700"
+  }
+},
+{
+  "type": "way",
+  "id": 1262841307,
+  "bounds": {
+    "minlat": 26.8089344,
+    "minlon": 80.9824685,
+    "maxlat": 26.8097132,
+    "maxlon": 80.9852649
+  },
+  "geometry": [
+    { "lat": 26.8089344, "lon": 80.9852649 },
+    { "lat": 26.8089899, "lon": 80.9849937 },
+    { "lat": 26.8090469, "lon": 80.9846883 },
+    { "lat": 26.8091012, "lon": 80.9844848 },
+    { "lat": 26.8094107, "lon": 80.9834652 },
+    { "lat": 26.8097132, "lon": 80.9824685 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Sultanpur Road",
+    "oneway": "yes",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 1262841308,
+  "bounds": {
+    "minlat": 26.8088229,
+    "minlon": 80.9852649,
+    "maxlat": 26.8089344,
+    "maxlon": 80.9859296
+  },
+  "geometry": [
+    { "lat": 26.8088229, "lon": 80.9859296 },
+    { "lat": 26.8089344, "lon": 80.9852649 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Sultanpur Road",
+    "oneway": "yes",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 1271226411,
+  "bounds": {
+    "minlat": 26.8073651,
+    "minlon": 81.0112366,
+    "maxlat": 26.8101489,
+    "maxlon": 81.0140573
+  },
+  "geometry": [
+    { "lat": 26.8101489, "lon": 81.0134484 },
+    { "lat": 26.8096869, "lon": 81.0140573 },
+    { "lat": 26.8073651, "lon": 81.0118454 },
+    { "lat": 26.8078271, "lon": 81.0112366 },
+    { "lat": 26.8101489, "lon": 81.0134484 }
+  ],
+  "tags": {
+    "addr:city": "Lucknow",
+    "addr:postcode": "226010",
+    "addr:street": "Shaheed Path",
+    "building": "retail",
+    "name": "Phoenix Palassio",
+    "phone": "+91 522 666 7700",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1273299364,
+  "bounds": {
+    "minlat": 26.8010242,
+    "minlon": 81.0033014,
+    "maxlat": 26.8017032,
+    "maxlon": 81.0034982
+  },
+  "geometry": [
+    { "lat": 26.8010242, "lon": 81.0034982 },
+    { "lat": 26.8015974, "lon": 81.0034084 },
+    { "lat": 26.8016628, "lon": 81.0033603 },
+    { "lat": 26.8017032, "lon": 81.0033014 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1279320995,
+  "bounds": {
+    "minlat": 26.8016467,
+    "minlon": 81.0025347,
+    "maxlat": 26.8019221,
+    "maxlon": 81.0040062
+  },
+  "geometry": [
+    { "lat": 26.8019221, "lon": 81.0025347 },
+    { "lat": 26.8017546, "lon": 81.0034299 },
+    { "lat": 26.8016467, "lon": 81.0040062 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Sultanpur Road",
+    "oneway": "yes",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 1279320996,
+  "bounds": {
+    "minlat": 26.8019221,
+    "minlon": 80.9858736,
+    "maxlat": 26.8089583,
+    "maxlon": 81.0025347
+  },
+  "geometry": [
+    { "lat": 26.8089583, "lon": 80.9858736 },
+    { "lat": 26.8088726, "lon": 80.9865852 },
+    { "lat": 26.8088306, "lon": 80.9872213 },
+    { "lat": 26.8087589, "lon": 80.9875598 },
+    { "lat": 26.8085710, "lon": 80.9881092 },
+    { "lat": 26.8083702, "lon": 80.9887237 },
+    { "lat": 26.8082550, "lon": 80.9889932 },
+    { "lat": 26.8081428, "lon": 80.9891751 },
+    { "lat": 26.8076923, "lon": 80.9899110 },
+    { "lat": 26.8074859, "lon": 80.9902430 },
+    { "lat": 26.8072840, "lon": 80.9905679 },
+    { "lat": 26.8066622, "lon": 80.9915778 },
+    { "lat": 26.8065351, "lon": 80.9917865 },
+    { "lat": 26.8063704, "lon": 80.9920570 },
+    { "lat": 26.8059732, "lon": 80.9927146 },
+    { "lat": 26.8056659, "lon": 80.9932082 },
+    { "lat": 26.8050338, "lon": 80.9941943 },
+    { "lat": 26.8046834, "lon": 80.9947748 },
+    { "lat": 26.8045437, "lon": 80.9950949 },
+    { "lat": 26.8044623, "lon": 80.9953057 },
+    { "lat": 26.8043705, "lon": 80.9955356 },
+    { "lat": 26.8041469, "lon": 80.9960956 },
+    { "lat": 26.8039396, "lon": 80.9966532 },
+    { "lat": 26.8036265, "lon": 80.9973902 },
+    { "lat": 26.8033352, "lon": 80.9981190 },
+    { "lat": 26.8030976, "lon": 80.9986990 },
+    { "lat": 26.8029861, "lon": 80.9989710 },
+    { "lat": 26.8028542, "lon": 80.9992867 },
+    { "lat": 26.8026050, "lon": 80.9998826 },
+    { "lat": 26.8024050, "lon": 81.0004512 },
+    { "lat": 26.8023427, "lon": 81.0006281 },
+    { "lat": 26.8020947, "lon": 81.0016879 },
+    { "lat": 26.8020806, "lon": 81.0017483 },
+    { "lat": 26.8019221, "lon": 81.0025347 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1279320997,
+  "bounds": {
+    "minlat": 26.8015689,
+    "minlon": 81.0024942,
+    "maxlat": 26.8018731,
+    "maxlon": 81.0039394
+  },
+  "geometry": [
+    { "lat": 26.8015689, "lon": 81.0039394 },
+    { "lat": 26.8017032, "lon": 81.0033014 },
+    { "lat": 26.8018731, "lon": 81.0024942 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1280082794,
+  "bounds": {
+    "minlat": 26.7910041,
+    "minlon": 81.0207406,
+    "maxlat": 26.7910631,
+    "maxlon": 81.0211146
+  },
+  "geometry": [
+    { "lat": 26.7910041, "lon": 81.0207406 },
+    { "lat": 26.7910126, "lon": 81.0209456 },
+    { "lat": 26.7910269, "lon": 81.0210094 },
+    { "lat": 26.7910631, "lon": 81.0211146 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1280082795,
+  "bounds": {
+    "minlat": 26.7907087,
+    "minlon": 81.0212073,
+    "maxlat": 26.7909928,
+    "maxlon": 81.0213120
+  },
+  "geometry": [
+    { "lat": 26.7909928, "lon": 81.0212073 },
+    { "lat": 26.7908806, "lon": 81.0212213 },
+    { "lat": 26.7908007, "lon": 81.0212553 },
+    { "lat": 26.7907087, "lon": 81.0213120 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1280119281,
+  "bounds": {
+    "minlat": 26.7726163,
+    "minlon": 80.9753749,
+    "maxlat": 26.7726753,
+    "maxlon": 80.9754193
+  },
+  "geometry": [
+    { "lat": 26.7726753, "lon": 80.9753749 },
+    { "lat": 26.7726163, "lon": 80.9754193 }
+  ],
+  "tags": {
+    "highway": "trunk_link"
+  }
+},
+{
+  "type": "way",
+  "id": 1280119282,
+  "bounds": {
+    "minlat": 26.7723379,
+    "minlon": 80.9752198,
+    "maxlat": 26.7724058,
+    "maxlon": 80.9752556
+  },
+  "geometry": [
+    { "lat": 26.7724058, "lon": 80.9752198 },
+    { "lat": 26.7723379, "lon": 80.9752556 }
+  ],
+  "tags": {
+    "highway": "trunk_link"
+  }
+},
+{
+  "type": "way",
+  "id": 1280123510,
+  "bounds": {
+    "minlat": 26.7884484,
+    "minlon": 80.9933012,
+    "maxlat": 26.7887227,
+    "maxlon": 80.9935943
+  },
+  "geometry": [
+    { "lat": 26.7887227, "lon": 80.9933075 },
+    { "lat": 26.7886725, "lon": 80.9933012 },
+    { "lat": 26.7886068, "lon": 80.9933059 },
+    { "lat": 26.7885578, "lon": 80.9933199 },
+    { "lat": 26.7885109, "lon": 80.9933526 },
+    { "lat": 26.7884724, "lon": 80.9933934 },
+    { "lat": 26.7884484, "lon": 80.9934518 },
+    { "lat": 26.7884505, "lon": 80.9935067 },
+    { "lat": 26.7884839, "lon": 80.9935943 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1280123511,
+  "bounds": {
+    "minlat": 26.7882253,
+    "minlon": 80.9930334,
+    "maxlat": 26.7884494,
+    "maxlon": 80.9933631
+  },
+  "geometry": [
+    { "lat": 26.7882253, "lon": 80.9933597 },
+    { "lat": 26.7883004, "lon": 80.9933631 },
+    { "lat": 26.7883421, "lon": 80.9933514 },
+    { "lat": 26.7883744, "lon": 80.9933280 },
+    { "lat": 26.7884036, "lon": 80.9932907 },
+    { "lat": 26.7884286, "lon": 80.9932463 },
+    { "lat": 26.7884432, "lon": 80.9932055 },
+    { "lat": 26.7884494, "lon": 80.9931401 },
+    { "lat": 26.7884338, "lon": 80.9930794 },
+    { "lat": 26.7884120, "lon": 80.9930334 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1280135494,
+  "bounds": {
+    "minlat": 26.8138264,
+    "minlon": 80.9731370,
+    "maxlat": 26.8140283,
+    "maxlon": 80.9735256
+  },
+  "geometry": [
+    { "lat": 26.8140283, "lon": 80.9731370 },
+    { "lat": 26.8138264, "lon": 80.9735256 }
+  ],
+  "tags": {
+    "alt_name": "Sultanpur Road",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Arjungunj-Cantonment Flyover",
+    "oneway": "yes",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 1280135495,
+  "bounds": {
+    "minlat": 26.8137683,
+    "minlon": 80.9731370,
+    "maxlat": 26.8140283,
+    "maxlon": 80.9734628
+  },
+  "geometry": [
+    { "lat": 26.8137683, "lon": 80.9734628 },
+    { "lat": 26.8140283, "lon": 80.9731370 }
+  ],
+  "tags": {
+    "alt_name": "Sultanpur Road",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Arjungunj-Cantonment Flyover",
+    "oneway": "yes",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 1280136468,
+  "bounds": {
+    "minlat": 26.8098099,
+    "minlon": 80.9820413,
+    "maxlat": 26.8099369,
+    "maxlon": 80.9824965
+  },
+  "geometry": [
+    { "lat": 26.8099369, "lon": 80.9820413 },
+    { "lat": 26.8098565, "lon": 80.9823295 },
+    { "lat": 26.8098099, "lon": 80.9824965 }
+  ],
+  "tags": {
+    "alt_name": "Sultanpur Road",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Arjungunj-Cantonment Flyover",
+    "oneway": "yes",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 1280136469,
+  "bounds": {
+    "minlat": 26.8097132,
+    "minlon": 80.9820055,
+    "maxlat": 26.8098492,
+    "maxlon": 80.9824685
+  },
+  "geometry": [
+    { "lat": 26.8097132, "lon": 80.9824685 },
+    { "lat": 26.8097653, "lon": 80.9822913 },
+    { "lat": 26.8098492, "lon": 80.9820055 }
+  ],
+  "tags": {
+    "alt_name": "Sultanpur Road",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Arjungunj-Cantonment Flyover",
+    "oneway": "yes",
+    "ref:old": "NH56",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 1281063442,
+  "bounds": {
+    "minlat": 26.8018731,
+    "minlon": 81.0016479,
+    "maxlat": 26.8020386,
+    "maxlon": 81.0024942
+  },
+  "geometry": [
+    { "lat": 26.8018731, "lon": 81.0024942 },
+    { "lat": 26.8020263, "lon": 81.0017331 },
+    { "lat": 26.8020386, "lon": 81.0016479 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1316128466,
+  "bounds": {
+    "minlat": 26.7994935,
+    "minlon": 81.0024925,
+    "maxlat": 26.7997613,
+    "maxlon": 81.0027058
+  },
+  "geometry": [
+    { "lat": 26.7994935, "lon": 81.0024925 },
+    { "lat": 26.7997613, "lon": 81.0027058 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Ahimamau Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1316128467,
+  "bounds": {
+    "minlat": 26.7994138,
+    "minlon": 81.0025876,
+    "maxlat": 26.7996852,
+    "maxlon": 81.0027971
+  },
+  "geometry": [
+    { "lat": 26.7996852, "lon": 81.0027971 },
+    { "lat": 26.7994138, "lon": 81.0025876 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Ahimamau Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1316128468,
+  "bounds": {
+    "minlat": 26.8042098,
+    "minlon": 81.0063632,
+    "maxlat": 26.8044566,
+    "maxlon": 81.0065685
+  },
+  "geometry": [
+    { "lat": 26.8042098, "lon": 81.0063632 },
+    { "lat": 26.8044566, "lon": 81.0065685 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Ahimamau Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1316128469,
+  "bounds": {
+    "minlat": 26.8041667,
+    "minlon": 81.0064626,
+    "maxlat": 26.8044303,
+    "maxlon": 81.0066892
+  },
+  "geometry": [
+    { "lat": 26.8044303, "lon": 81.0066892 },
+    { "lat": 26.8041667, "lon": 81.0064626 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Ahimamau Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1316131466,
+  "bounds": {
+    "minlat": 26.7718114,
+    "minlon": 80.9712996,
+    "maxlat": 26.7718345,
+    "maxlon": 80.9715657
+  },
+  "geometry": [
+    { "lat": 26.7718345, "lon": 80.9715657 },
+    { "lat": 26.7718114, "lon": 80.9712996 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ फ्लाईओवर",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1316131467,
+  "bounds": {
+    "minlat": 26.7719376,
+    "minlon": 80.9714185,
+    "maxlat": 26.7719499,
+    "maxlon": 80.9715663
+  },
+  "geometry": [
+    { "lat": 26.7719376, "lon": 80.9714185 },
+    { "lat": 26.7719499, "lon": 80.9715663 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ फ्लाईओवर",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1316131468,
+  "bounds": {
+    "minlat": 26.7724719,
+    "minlon": 80.9751185,
+    "maxlat": 26.7726163,
+    "maxlon": 80.9754193
+  },
+  "geometry": [
+    { "lat": 26.7724719, "lon": 80.9751185 },
+    { "lat": 26.7726163, "lon": 80.9754193 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ फ्लाईओवर",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1316131469,
+  "bounds": {
+    "minlat": 26.7723502,
+    "minlon": 80.9750842,
+    "maxlat": 26.7724058,
+    "maxlon": 80.9752198
+  },
+  "geometry": [
+    { "lat": 26.7724058, "lon": 80.9752198 },
+    { "lat": 26.7723502, "lon": 80.9750842 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "alt_name:en": "Shaheed Path",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path Flyover",
+    "name:etymology:wikidata": "Q643638",
+    "name:hi": "शहीद पथ फ्लाईओवर",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1361919090,
+  "bounds": {
+    "minlat": 26.8200213,
+    "minlon": 81.0127956,
+    "maxlat": 26.8200449,
+    "maxlon": 81.0129120
+  },
+  "geometry": [
+    { "lat": 26.8200213, "lon": 81.0127956 },
+    { "lat": 26.8200449, "lon": 81.0129120 }
+  ],
+  "tags": {
+    "highway": "trunk_link"
+  }
+},
+{
+  "type": "way",
+  "id": 1361919091,
+  "bounds": {
+    "minlat": 26.8204843,
+    "minlon": 81.0129422,
+    "maxlat": 26.8204983,
+    "maxlon": 81.0130177
+  },
+  "geometry": [
+    { "lat": 26.8204983, "lon": 81.0130177 },
+    { "lat": 26.8204843, "lon": 81.0129422 }
+  ],
+  "tags": {
+    "highway": "trunk_link"
+  }
+},
+{
+  "type": "way",
+  "id": 1378566145,
+  "bounds": {
+    "minlat": 26.8117510,
+    "minlon": 81.0138436,
+    "maxlat": 26.8147996,
+    "maxlon": 81.0150777
+  },
+  "geometry": [
+    { "lat": 26.8117510, "lon": 81.0138436 },
+    { "lat": 26.8117888, "lon": 81.0139514 },
+    { "lat": 26.8122769, "lon": 81.0143423 },
+    { "lat": 26.8128036, "lon": 81.0147044 },
+    { "lat": 26.8130218, "lon": 81.0147947 },
+    { "lat": 26.8133350, "lon": 81.0149243 },
+    { "lat": 26.8137108, "lon": 81.0150397 },
+    { "lat": 26.8147996, "lon": 81.0150777 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1378566146,
+  "bounds": {
+    "minlat": 26.8110763,
+    "minlon": 81.0133770,
+    "maxlat": 26.8117510,
+    "maxlon": 81.0138436
+  },
+  "geometry": [
+    { "lat": 26.8110763, "lon": 81.0133770 },
+    { "lat": 26.8115919, "lon": 81.0137357 },
+    { "lat": 26.8117510, "lon": 81.0138436 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1378566147,
+  "bounds": {
+    "minlat": 26.8118913,
+    "minlon": 81.0133954,
+    "maxlat": 26.8159009,
+    "maxlon": 81.0145703
+  },
+  "geometry": [
+    { "lat": 26.8118913, "lon": 81.0133954 },
+    { "lat": 26.8126072, "lon": 81.0139451 },
+    { "lat": 26.8128612, "lon": 81.0141170 },
+    { "lat": 26.8131171, "lon": 81.0142605 },
+    { "lat": 26.8132793, "lon": 81.0143384 },
+    { "lat": 26.8134008, "lon": 81.0143869 },
+    { "lat": 26.8136375, "lon": 81.0144638 },
+    { "lat": 26.8137903, "lon": 81.0145029 },
+    { "lat": 26.8138619, "lon": 81.0145160 },
+    { "lat": 26.8141068, "lon": 81.0145429 },
+    { "lat": 26.8143556, "lon": 81.0145703 },
+    { "lat": 26.8146682, "lon": 81.0145571 },
+    { "lat": 26.8149706, "lon": 81.0145189 },
+    { "lat": 26.8157411, "lon": 81.0142899 },
+    { "lat": 26.8159009, "lon": 81.0142411 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1378566148,
+  "bounds": {
+    "minlat": 26.8117842,
+    "minlon": 81.0133149,
+    "maxlat": 26.8118913,
+    "maxlon": 81.0133954
+  },
+  "geometry": [
+    { "lat": 26.8117842, "lon": 81.0133149 },
+    { "lat": 26.8118913, "lon": 81.0133954 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1378566149,
+  "bounds": {
+    "minlat": 26.8118343,
+    "minlon": 81.0135120,
+    "maxlat": 26.8159448,
+    "maxlon": 81.0146943
+  },
+  "geometry": [
+    { "lat": 26.8159448, "lon": 81.0143574 },
+    { "lat": 26.8155907, "lon": 81.0144679 },
+    { "lat": 26.8149983, "lon": 81.0146461 },
+    { "lat": 26.8148415, "lon": 81.0146711 },
+    { "lat": 26.8146832, "lon": 81.0146844 },
+    { "lat": 26.8143488, "lon": 81.0146943 },
+    { "lat": 26.8142234, "lon": 81.0146876 },
+    { "lat": 26.8139661, "lon": 81.0146621 },
+    { "lat": 26.8137752, "lon": 81.0146248 },
+    { "lat": 26.8135491, "lon": 81.0145694 },
+    { "lat": 26.8133217, "lon": 81.0144956 },
+    { "lat": 26.8132369, "lon": 81.0144547 },
+    { "lat": 26.8129203, "lon": 81.0142978 },
+    { "lat": 26.8128302, "lon": 81.0142438 },
+    { "lat": 26.8127200, "lon": 81.0141750 },
+    { "lat": 26.8125274, "lon": 81.0140368 },
+    { "lat": 26.8118343, "lon": 81.0135120 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1378566150,
+  "bounds": {
+    "minlat": 26.8117249,
+    "minlon": 81.0134266,
+    "maxlat": 26.8118343,
+    "maxlon": 81.0135120
+  },
+  "geometry": [
+    { "lat": 26.8118343, "lon": 81.0135120 },
+    { "lat": 26.8117249, "lon": 81.0134266 }
+  ],
+  "tags": {
+    "alt_name": "Lucknow Bypass",
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Shaheed Path",
+    "name:etymology:wikidata": "Q643638",
+    "oneway": "yes",
+    "ref": "NH27;NH30",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1384019715,
+  "bounds": {
+    "minlat": 26.8058935,
+    "minlon": 81.0077640,
+    "maxlat": 26.8073216,
+    "maxlon": 81.0085588
+  },
+  "geometry": [
+    { "lat": 26.8058935, "lon": 81.0077640 },
+    { "lat": 26.8060635, "lon": 81.0077769 },
+    { "lat": 26.8061831, "lon": 81.0078412 },
+    { "lat": 26.8065155, "lon": 81.0081008 },
+    { "lat": 26.8068577, "lon": 81.0083785 },
+    { "lat": 26.8069856, "lon": 81.0084594 },
+    { "lat": 26.8070932, "lon": 81.0085296 },
+    { "lat": 26.8071983, "lon": 81.0085588 },
+    { "lat": 26.8073216, "lon": 81.0085535 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1384019716,
+  "bounds": {
+    "minlat": 26.8036396,
+    "minlon": 81.0065773,
+    "maxlat": 26.8074243,
+    "maxlon": 81.0097414
+  },
+  "geometry": [
+    { "lat": 26.8036396, "lon": 81.0065773 },
+    { "lat": 26.8037474, "lon": 81.0065907 },
+    { "lat": 26.8067231, "lon": 81.0090825 },
+    { "lat": 26.8071468, "lon": 81.0094741 },
+    { "lat": 26.8074243, "lon": 81.0097414 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1384019718,
+  "bounds": {
+    "minlat": 26.8074243,
+    "minlon": 81.0097414,
+    "maxlat": 26.8079057,
+    "maxlon": 81.0103217
+  },
+  "geometry": [
+    { "lat": 26.8074243, "lon": 81.0097414 },
+    { "lat": 26.8079057, "lon": 81.0103217 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1384019719,
+  "bounds": {
+    "minlat": 26.8065087,
+    "minlon": 81.0084464,
+    "maxlat": 26.8074351,
+    "maxlon": 81.0097414
+  },
+  "geometry": [
+    { "lat": 26.8074243, "lon": 81.0097414 },
+    { "lat": 26.8074351, "lon": 81.0095775 },
+    { "lat": 26.8074070, "lon": 81.0094803 },
+    { "lat": 26.8072883, "lon": 81.0093248 },
+    { "lat": 26.8071089, "lon": 81.0091405 },
+    { "lat": 26.8068622, "lon": 81.0088683 },
+    { "lat": 26.8066934, "lon": 81.0086997 },
+    { "lat": 26.8065987, "lon": 81.0086012 },
+    { "lat": 26.8065295, "lon": 81.0085232 },
+    { "lat": 26.8065087, "lon": 81.0084464 }
+  ],
+  "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1466378283,
+  "bounds": {
+    "minlat": 26.8123051,
+    "minlon": 81.0190648,
+    "maxlat": 26.8140384,
+    "maxlon": 81.0209266
+  },
+  "geometry": [
+    { "lat": 26.8134396, "lon": 81.0190648 },
+    { "lat": 26.8140384, "lon": 81.0201122 },
+    { "lat": 26.8129041, "lon": 81.0209266 },
+    { "lat": 26.8123051, "lon": 81.0198790 },
+    { "lat": 26.8134396, "lon": 81.0190648 }
+  ],
+  "tags": {
+    "leisure": "stadium",
+    "name": "Ekana Football Stadium",
+    "sport": "soccer"
+  }
+},
+{
+  "type": "way",
+  "id": 1466378285,
+  "bounds": {
+    "minlat": 26.8120765,
+    "minlon": 81.0182172,
+    "maxlat": 26.8128853,
+    "maxlon": 81.0191251
+  },
+  "geometry": [
+    { "lat": 26.8121255, "lon": 81.0184473 },
+    { "lat": 26.8122056, "lon": 81.0183341 },
+    { "lat": 26.8123134, "lon": 81.0182548 },
+    { "lat": 26.8124379, "lon": 81.0182172 },
+    { "lat": 26.8125666, "lon": 81.0182252 },
+    { "lat": 26.8126866, "lon": 81.0182779 },
+    { "lat": 26.8127859, "lon": 81.0183701 },
+    { "lat": 26.8128544, "lon": 81.0184924 },
+    { "lat": 26.8128853, "lon": 81.0186327 },
+    { "lat": 26.8128729, "lon": 81.0187882 },
+    { "lat": 26.8128143, "lon": 81.0189299 },
+    { "lat": 26.8127165, "lon": 81.0190412 },
+    { "lat": 26.8125909, "lon": 81.0191089 },
+    { "lat": 26.8124523, "lon": 81.0191251 },
+    { "lat": 26.8123169, "lon": 81.0190879 },
+    { "lat": 26.8122007, "lon": 81.0190016 },
+    { "lat": 26.8121173, "lon": 81.0188765 },
+    { "lat": 26.8120765, "lon": 81.0187272 },
+    { "lat": 26.8120809, "lon": 81.0185828 },
+    { "lat": 26.8121255, "lon": 81.0184473 }
+  ],
+  "tags": {
+    "leisure": "stadium",
+    "name": "Ekana International Indoor Stadium"
+  }
+},
+{
+  "type": "way",
+  "id": 1486759331,
+  "bounds": {
+    "minlat": 26.8036396,
+    "minlon": 81.0065773,
+    "maxlat": 26.8077727,
+    "maxlon": 81.0103853
+  },
+  "geometry": [
+    { "lat": 26.8077727, "lon": 81.0103853 },
+    { "lat": 26.8077074, "lon": 81.0103046 },
+    { "lat": 26.8074571, "lon": 81.0099952 },
+    { "lat": 26.8073718, "lon": 81.0098898 },
+    { "lat": 26.8070606, "lon": 81.0095787 },
+    { "lat": 26.8061701, "lon": 81.0087767 },
+    { "lat": 26.8056885, "lon": 81.0083804 },
+    { "lat": 26.8037072, "lon": 81.0067499 },
+    { "lat": 26.8036800, "lon": 81.0067181 },
+    { "lat": 26.8036607, "lon": 81.0066788 },
+    { "lat": 26.8036396, "lon": 81.0065773 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1486759333,
+  "bounds": {
+    "minlat": 26.8079057,
+    "minlon": 81.0103217,
+    "maxlat": 26.8079422,
+    "maxlon": 81.0103660
+  },
+  "geometry": [
+    { "lat": 26.8079057, "lon": 81.0103217 },
+    { "lat": 26.8079422, "lon": 81.0103660 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1486759336,
+  "bounds": {
+    "minlat": 26.8077727,
+    "minlon": 81.0103853,
+    "maxlat": 26.8078397,
+    "maxlon": 81.0104680
+  },
+  "geometry": [
+    { "lat": 26.8078397, "lon": 81.0104680 },
+    { "lat": 26.8077727, "lon": 81.0103853 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1557254239,
+  "bounds": {
+    "minlat": 26.8023361,
+    "minlon": 81.0004059,
+    "maxlat": 26.8024050,
+    "maxlon": 81.0004512
+  },
+  "geometry": [
+    { "lat": 26.8024050, "lon": 81.0004512 },
+    { "lat": 26.8023361, "lon": 81.0004059 }
+  ],
+  "tags": {
+    "highway": "primary_link"
+  }
+},
+{
+  "type": "way",
+  "id": 1557254241,
+  "bounds": {
+    "minlat": 26.8030254,
+    "minlon": 80.9986600,
+    "maxlat": 26.8030976,
+    "maxlon": 80.9986990
+  },
+  "geometry": [
+    { "lat": 26.8030976, "lon": 80.9986990 },
+    { "lat": 26.8030254, "lon": 80.9986600 }
+  ],
+  "tags": {
+    "highway": "primary_link"
+  }
+},
+{
+  "type": "way",
+  "id": 1557254242,
+  "bounds": {
+    "minlat": 26.8043029,
+    "minlon": 80.9954999,
+    "maxlat": 26.8043705,
+    "maxlon": 80.9955356
+  },
+  "geometry": [
+    { "lat": 26.8043705, "lon": 80.9955356 },
+    { "lat": 26.8043029, "lon": 80.9954999 }
+  ],
+  "tags": {
+    "highway": "primary_link"
+  }
+},
+{
+  "type": "way",
+  "id": 1557254243,
+  "bounds": {
+    "minlat": 26.8064801,
+    "minlon": 80.9917422,
+    "maxlat": 26.8065351,
+    "maxlon": 80.9917865
+  },
+  "geometry": [
+    { "lat": 26.8065351, "lon": 80.9917865 },
+    { "lat": 26.8064801, "lon": 80.9917422 }
+  ],
+  "tags": {
+    "highway": "primary_link"
+  }
+},
+{
+  "type": "way",
+  "id": 1557254244,
+  "bounds": {
+    "minlat": 26.8074313,
+    "minlon": 80.9902001,
+    "maxlat": 26.8074859,
+    "maxlon": 80.9902430
+  },
+  "geometry": [
+    { "lat": 26.8074859, "lon": 80.9902430 },
+    { "lat": 26.8074313, "lon": 80.9902001 }
+  ],
+  "tags": {
+    "highway": "primary_link"
+  }
+},
+{
+  "type": "way",
+  "id": 1557254247,
+  "bounds": {
+    "minlat": 26.8090561,
+    "minlon": 80.9824965,
+    "maxlat": 26.8098099,
+    "maxlon": 80.9852703
+  },
+  "geometry": [
+    { "lat": 26.8098099, "lon": 80.9824965 },
+    { "lat": 26.8095881, "lon": 80.9832036 },
+    { "lat": 26.8092195, "lon": 80.9844006 },
+    { "lat": 26.8090561, "lon": 80.9852703 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1557254248,
+  "bounds": {
+    "minlat": 26.8089583,
+    "minlon": 80.9852703,
+    "maxlat": 26.8090561,
+    "maxlon": 80.9858736
+  },
+  "geometry": [
+    { "lat": 26.8090561, "lon": 80.9852703 },
+    { "lat": 26.8089583, "lon": 80.9858736 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 7418678,
+  "bounds": {
+    "minlat": 26.8100598,
+    "minlon": 81.0154638,
+    "maxlat": 26.8124540,
+    "maxlon": 81.0181464
+  },
+  "tags": {
+    "alt_name": "Ekana International Cricket Stadium",
+    "building": "stadium",
+    "building:levels": "11",
+    "leisure": "stadium",
+    "name": "BRSABV Ekana Cricket Stadium",
+    "name:etymology:wikidata": "Q233289",
+    "type": "multipolygon",
+    "wikidata": "Q18127550",
+    "wikipedia": "en:Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium"
+  }
+}
+
+  ]
+}

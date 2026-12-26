@@ -1,0 +1,62 @@
+// The walker's own car: right-hand drive, simple bicycle-model steering, kept to the market road by point checks around the body.
+import * as THREE from 'three';
+import {gauge} from './textures.js';
+const HALF=.84,REACH=[2.15,1.1,0,-1.1,-2.15],MAX=14;
+export function makeCar(scene,W,TR){
+ const side=()=>W.ROAD?W.ROAD-1.08:7.12;
+ const g=new THREE.Group(),own={mypaint:new THREE.MeshPhysicalMaterial({color:'#efe4c8',roughness:.3,metalness:.05,clearcoat:1,clearcoatRoughness:.08,side:THREE.DoubleSide}),mytail:W.M.mytail.clone(),head:W.M.head.clone(),black:W.M.black.clone()};own.black.side=THREE.DoubleSide;
+ const part=n=>{const q=new THREE.Group();for(const p of W.prims(n)){const k=p.material.name,m=new THREE.Mesh(p.geometry,own[k]||W.M[k]||W.M.black);m.castShadow=k!=='cglass'&&k!=='head';m.receiveShadow=k!=='cglass';if(k==='cglass')m.renderOrder=3;q.add(m)}return q};
+ const cream=new THREE.Group();g.add(cream);cream.add(part('mycar'));const steer=part('mysteer');steer.position.set(-.36,.93,.13);cream.add(steer);
+ const wheels=[[-.825,1.33,1],[.825,1.33,1],[-.825,-1.3,0],[.825,-1.3,0]].map(([x,z,f])=>{const h=new THREE.Group(),w=part('mywheel');h.position.set(x,.33,z);h.add(w);cream.add(h);return{h,w,f}});
+ // working gauges: the needle follows the real speed
+ const dials=[[-.36,.075,gauge(60,10,'km/h')],[-.55,.045,gauge(4,1,'fuel')],[-.17,.045,gauge(4,1,'temp')]].map(([x,r,t],i)=>{const h=new THREE.Group(),f=new THREE.Mesh(new THREE.CircleGeometry(r,28),new THREE.MeshStandardMaterial({map:t,emissiveMap:t,emissive:'#ffc27a',emissiveIntensity:.35,roughness:.5})),n=new THREE.Mesh(new THREE.PlaneGeometry(r*.06,r*.8).translate(0,r*.34,0),new THREE.MeshBasicMaterial({color:'#c4231a'}));n.position.z=.004;h.add(f,n);h.position.set(x,.85,.39);h.rotation.y=Math.PI;cream.add(h);n.rotation.z=i?-.5:2.356;return{f,n}});
+ const beam=new THREE.SpotLight('#fff0cf',0,46,.52,.7,1.5);beam.position.set(0,.8,2.3);beam.target.position.set(0,.1,13);g.add(beam,beam.target);
+ const blob=new THREE.Mesh(W.blobGeo,W.blobMat);blob.scale.set(2.5,1,5.2);blob.position.y=.02;g.add(blob);g.rotation.order='YXZ';scene.add(g);
+ const C={g,model:'cream',seat:[-.36,-.345,-.36],eye:[-.36,1.235,-.27],x:0,z:0,ry:0,v:0,st:0,s:24,l:-7.15,roll:0,pitch:0,h:0,hp:0,on:false,bump:null,beamOn:0};
+ const pose=()=>{g.position.set(C.x,C.y=C.h,C.z);g.rotation.set(C.pitch+C.hp,C.ry,C.roll)};
+ // park in a real gap in the row of kerbside cars, facing the way traffic flows on that side
+ C.park=(s,sd)=>{let b=null;for(const q of W.slots)if(q.sd===sd&&(!b||Math.abs(q.s-s)<Math.abs(b.s-s)))b=q;const p=W.at(b.s,sd*side(),{});C.x=p.x;C.z=p.z;C.s=b.s;C.l=sd*side();C.ry=Math.atan2(-p.tx*sd,-p.tz*sd);C.v=C.st=C.roll=C.pitch=C.h=C.hp=0;pose()};
+ // straight onto the road beside s, in the lane nearest that side, clear of the traffic
+ C.place=(s,sd)=>{const S=W.slots.map(q=>q.s),a=Math.min(...S),b=Math.max(...S),l=sd*(side()-2.7);let best=null;for(const o of[0,5,-5,10,-10,16,-16,24]){const t=Math.max(a,Math.min(b,s+o)),p=W.at(t,l,{}),near=Math.min(99,...TR.cars.map(c=>Math.hypot(c.p.x-p.x,c.p.z-p.z)));if(!best||near>best.near+.01)best={t,p,near};if(near>6.5)break}const p=best.p;C.x=p.x;C.z=p.z;C.s=best.t;C.l=l;C.ry=Math.atan2(-p.tx*sd,-p.tz*sd);C.v=C.st=C.roll=C.pitch=C.h=C.hp=0;pose()};
+ const q0={},fixPoint=(x,z)=>{ // how far, and which way, a point must move to be back on the road
+  if(W.fix)return W.fix(x,z,C);
+  const q=W.proj(x,z,C.s),al=Math.abs(q.l),RB=W.RB,RE=W.RE;let r=null;
+  for(const[c,rad]of[[RB,5.1],[RE,3.7]]){const dx=x-c.x,dz=z-c.z,d=Math.hypot(dx,dz)||1;if(d<rad)return[dx/d*(rad-d),dz/d*(rad-d)]}
+  if(q.s>0&&q.s<764&&al<=8.1)return r;
+  for(const[c,rad,near]of[[RB,17,q.s<11],[RE,12,q.s>752]])if(near){const dx=x-c.x,dz=z-c.z,d=Math.hypot(dx,dz);if(d<=rad)return null;const e=d-rad;if(!(q.s>0&&q.s<764)||e<al-8.1)return[-dx/d*e,-dz/d*e]}
+  const sd=Math.sign(q.l),e=al-8.1;W.at(q.s,0,q0);return[q0.tz*sd*e,-q0.tx*sd*e]};
+ const shove=(cx,cz,lz)=>{const co=Math.cos(C.ry),si=Math.sin(C.ry),side=cx*co-cz*si,fwd=cx*si+cz*co;C.ry+=Math.max(-.05,Math.min(.05,side*lz/(lz*lz+3)*.6));C.x+=cx*.75;C.z+=cz*.75;const k=Math.min(.9,Math.abs(fwd)*5);if(fwd*C.v<0){if(Math.abs(C.v)*k>1.1&&C.bump)C.bump(Math.abs(C.v));C.v*=1-k}};
+ C.update=(dt,inp)=>{const o0=C.v;if(inp.brake)C.v-=Math.sign(C.v)*Math.min(Math.abs(C.v),13*dt);else if(inp.t>.05)C.v+=(C.v<-.1?10:(sport?.push||5.2)*Math.max(0,1-C.v/((W.vmax||MAX)*(sport?.top||1)))*inp.t*(W.vmax?1.25:1)+(C.v<2?1.2:0))*dt;else if(inp.t<-.05)C.v+=(C.v>.3?-10:C.v>-4.5?-3.2:0)*dt;else C.v-=Math.sign(C.v)*Math.min(Math.abs(C.v),(.9+Math.abs(C.v)*.07)*dt);
+  const want=inp.x*.6/(1+Math.abs(C.v)*.1);C.st+=(want-C.st)*Math.min(1,dt*(inp.x?4.2:7));const h0=C.ry;C.ry-=C.v*Math.tan(C.st)/2.63*dt;C.x+=Math.sin(C.ry)*C.v*dt;C.z+=Math.cos(C.ry)*C.v*dt;
+  for(let it=0;it<4;it++){const co=Math.cos(C.ry),si=Math.sin(C.ry);let m=0,b=null,bz=0;for(const lz of REACH)for(const lx of[-C.half,C.half]){const f=fixPoint(C.x+lx*co+lz*si,C.z-lx*si+lz*co);if(f){const d=Math.hypot(f[0],f[1]);if(d>m){m=d;b=f;bz=lz}}}if(!b||m<.004)break;shove(b[0],b[1],bz)}
+  for(const c of TR.cars){const dx=c.p.x-C.x,dz=c.p.z-C.z;if(dx*dx+dz*dz>30)continue;const e=TR.size(c.t),co=Math.cos(C.ry),si=Math.sin(C.ry),c2=Math.cos(c.ry),s2=Math.sin(c.ry),n=e.hl>1.6?[-1,0,1]:[-.6,.6];for(const a of[-1.4,0,1.4])for(const k of n){const x1=C.x+a*si,z1=C.z+a*co,r=.8+e.hw,x2=c.p.x+k*(e.hl-e.hw)*s2,z2=c.p.z+k*(e.hl-e.hw)*c2,ex=x1-x2,ez=z1-z2,d=Math.hypot(ex,ez);if(d<r&&d>1e-3){shove(ex/d*(r-d),ez/d*(r-d),a);if(!c.parked)c.v*=.5}}}
+  const q=W.proj(C.x,C.z,C.s);C.s=q.s;C.l=q.l;
+  // climbing over the divider: the axle that is on it goes up, and the belly is held clear of it
+  if(W.DV){const co=Math.cos(C.ry),si=Math.sin(C.ry),up=z=>{let h=0;for(const x of[-.72,0,.72]){const p=W.proj(C.x+x*co+z*si,C.z-x*si+z*co,C.s);h=Math.max(h,W.DV.lift(p.s,p.l))}return h},f=up(1.32),r=up(-1.32),m=up(0),y=Math.max((f+r)/2,m*.62,Math.max(f,r)*.55),k=Math.min(1,dt*15);if((f||r)&&!C.over){C.over=1;C.v*=.86;if(C.bump&&Math.abs(C.v)>1)C.bump(3.2)}else if(!f&&!r)C.over=0;C.h+=(y-C.h)*k;C.hp+=(-(f-r)/2.9-C.hp)*k;if(W.DV.update(dt,C)&&C.bump&&Math.abs(C.v)>1.5)C.bump(2)}
+  anim(dt,o0,h0,inp.brake||(inp.t<-.05&&C.v>.3))};
+ // body sway, turning wheels, gauges and brake lights
+ const anim=(dt,o0,h0,stopping)=>{const acc=(C.v-o0)/Math.max(dt,.001);C.pitch+=(Math.max(-.022,Math.min(.022,-acc*.0024))-C.pitch)*Math.min(1,dt*6);C.roll+=(Math.max(-.035,Math.min(.035,(C.ry-h0)/Math.max(dt,.001)*C.v*-.006))-C.roll)*Math.min(1,dt*5);
+  for(const w of sport?sport.wheels:wheels){w.w.rotation.x+=C.v*dt/(sport?.r||.32);if(w.f)w.h.rotation.y=-C.st}if(sport){sport.steer.quaternion.setFromAxisAngle(sport.axis,C.st*5.5);sport.tail.emissiveIntensity=stopping?1.5:.12+C.beamOn*.3}steer.rotation.set(.42,0,C.st*5.5);dials[0].n.rotation.z=2.356-Math.min(1,Math.abs(C.v)*3.6/60)*4.712;own.mytail.emissiveIntensity=stopping?2.6:C.beamOn*.5;pose()};
+ // carried along by the convoy (kafila.js): the place on the road is given, the car only plays along
+ C.follow=(dt,o)=>{const v0=C.v,h0=C.ry;C.x=o.x;C.z=o.z;C.s=o.s;C.l=o.l;C.ry=o.ry;C.v=o.v;C.h=C.hp=0;if(dt>0){const t=Math.atan2(Math.sin(C.ry-h0),Math.cos(C.ry-h0))/dt;C.st+=(Math.max(-.5,Math.min(.5,-Math.atan(2.63*t/Math.max(2,C.v))))-C.st)*Math.min(1,dt*6);anim(dt,v0,h0,o.brake)}else pose()};
+ // a coat of paint and blinking indicators for the Scorpio; null brings its own colour back
+ C.dress=k=>{const f=fleet.scorpio;if(f)f.paint.color.set(k||f.colour)};C.hazard=k=>{const f=fleet.scorpio;if(f)f.amber.emissiveIntensity=k*2.4};
+ C.light=k=>{C.beamOn=k;beam.intensity=C.on?(k>.9?95:k*16):0;for(const d of dials)d.f.material.emissiveIntensity=.2+k*.7;own.head.emissiveIntensity=C.on?.4+k*2.4:.15;for(const f of Object.values(fleet))for(const[m,a,b]of f.glow)m.emissiveIntensity=C.on?a+k*b:Math.min(a,.1+k*.5)};
+ // world position of a point given in car space (x right-to-left, y up, z forward)
+ C.point=(x,y,z,o)=>o.set(x,y,z).applyMatrix4(g.matrixWorld);
+ C.use=(w,t)=>{W=w;TR=t};
+ // the cars made in Blender (tools/make_porsche.py and tools/make_scorpio.py); a chosen one takes the place of the cream car as soon as it has loaded
+ const fleet=C.fleet={};let sport=null,want='cream';const P=(color,roughness,metalness=0,o={})=>new THREE.MeshStandardMaterial({color,roughness,metalness,...o}),clear=(c,o)=>P(c,.03,0,{transparent:true,opacity:o,depthWrite:false,side:THREE.DoubleSide,envMapIntensity:1.5}),two={side:THREE.DoubleSide},paint=(color,roughness=.36,metalness=0)=>new THREE.MeshPhysicalMaterial({color,roughness,metalness,clearcoat:1,clearcoatRoughness:.04,side:THREE.DoubleSide}),lit=(c,r,e,i=.12,m=0)=>P(c,r,m,{emissive:e,emissiveIntensity:i});
+ const add=(key,scene,{M,black,solid,see,steerAt,axis,wheels:[wx,wy,wz,r],...o})=>{scene.traverse(q=>{if(!q.isMesh)return;const n=q.material.name;q.userData.mat=n;q.material=M[n]||black;const c=see.test(n);q.castShadow=solid.test(n);q.receiveShadow=!c;if(c)q.renderOrder=3});
+  const get=n=>scene.getObjectByName(n),root=new THREE.Group(),wheels=[],st=new THREE.Group();root.add(get('body').clone());st.add(get('steer').clone());st.position.set(...steerAt);root.add(st);
+  for(const sd of[1,-1])for(const z of[wz,-wz]){const h=new THREE.Group(),w=new THREE.Group(),two=get('wheel'),m=(two||get(sd>0?'wheelL':'wheelR')).clone();if(two)m.rotation.y=sd>0?0:Math.PI;else m.position.x=-sd*wx;w.add(m);h.add(w);h.position.set(sd*wx,wy,z);root.add(h);wheels.push({h,w,f:z>0})}
+  root.visible=false;g.add(root);fleet[key]={root,wheels,steer:st,axis:new THREE.Vector3(...axis).normalize(),r,...o};C.pick(want)};
+ C.addPorsche=scene=>{const tail=lit('#a30d0a',.2,'#ff1a10'),bulb=lit('#fff6e2',.2,'#ffe2ae',.1,.2),chrome=P('#dcdcd8',.1,1),alu=P('#b9babc',.28,1);
+  add('porsche',scene,{black:P('#0c0c0d',.65,0,two),solid:/^(Paint|Tyre|Black|Fuchs aluminium)$/,see:/^(Glass|Lens|Flute)$/,M:{Paint:paint('#b3120e'),Jamb:P('#7c0f0c',.5,0,two),Tail:tail,Bulb:bulb,Lamp:lit('#e8e6df',.16,'#ffd9a0',.12,.9),Chrome:chrome,'Mirror glass':chrome,'Fuchs aluminium':alu,'Brake steel':alu,Badge:P('#d9ab4a',.25,1),Glass:clear('#1c2622',.3),Lens:clear('#ffffff',.13),Flute:clear('#ffffff',.3),Amber:P('#e07a12',.15),Plate:P('#e6e2d6',.45),Leather:P('#5b3a22',.55),Piping:P('#2f1d10',.7),Headliner:P('#cbbfa8',.95),Dial:lit('#efe9d8',.5,'#efe0b8',.25),Needle:P('#e8501a',.5),Enamel:P('#a3150f',.3),'Tyre letter':P('#3a3a3a',.7),Tyre:P('#1a1919',.85),Carpet:P('#262320',.95),'Door card':P('#2d2723',.7,0,two)},
+   steerAt:[.33,.837,.262],axis:[0,-.367,.93],wheels:[.682,.315,1.135,.32],tail,glow:[[bulb,.6,3.4]],seat:[.33,-.575,-.25],eye:[.33,1.09,-.17],push:8,top:1.35,half:.84,legs:[-1.72,.46,.24],lift:.07,lamp:.8})};
+ C.addScorpio=scene=>{const tail=lit('#4a0406',.12,'#e80f08',.05),line=lit('#c81a12',.2,'#ff1a0e',.8),drl=lit('#ffffff',.2,'#eaf2ff',1.2),lamp=lit('#f2f4f6',.08,'#fff0d2',.2,.6),chrome=P('#e4e4e2',.12,1),amber=lit('#e07a12',.2,'#ff8a14',0),coat=Object.assign(paint('#0d2a45',.3,.3),{specularIntensity:.4,clearcoat:.8,clearcoatRoughness:.11}),clad=P('#17181a',.72,0,two);
+  add('scorpio',scene,{black:P('#0b0b0c',.35,0,two),solid:/^(Paint|Tyre|Black|Clad|Grille|Lampbox|Alloy)$/,see:/^(Glass|Lens)$/,M:{Lens:clear('#e9f1f6',.13),Paint:coat,Sunroof:P('#050607',.06,.3),Rail:P('#d9dbdd',.32,.9),Rev:P('#eceff0',.15,.1),Lamp2:lit('#f3f3ee',.2,'#fff3dc',.6),Glass:clear('#0f1615',.42),Chrome:chrome,Alloy:P('#b4b7ba',.3,1),Clad:clad,Grille:P('#08090a',.16,.2,two),Mesh:P('#0d0e0f',.8,0,two),Lampbox:P('#101214',.12,.5,two),Lamp:lamp,Drl:drl,Tail:tail,Glow:line,Amber:amber,Dark:P('#0a0a0a',.95,0,two),Trim:P('#1b1a1b',.75,0,two),Tan:P('#5a3b28',.6),Seat:P('#4a2e20',.6),Liner:P('#b9b2a4',.95),Dial:lit('#0a0f16',.3,'#7fc4ff',.35),Screen:lit('#05080d',.12,'#3f7fc4',.1),Plate:P('#f3f1e8',.45),Ink:P('#141414',.6),Tyre:P('#171717',.88)},
+   steerAt:[-.4,1.185,.41],axis:[0,-.352,.936],wheels:[.80,.385,1.375,.385],tail,glow:[[drl,1.2,2.2],[lamp,.4,4],[line,.6,1]],seat:[-.4,-.09,-.08],eye:[-.4,1.5,-.02],push:6.8,top:1.2,half:.92,lamp:1,paint:coat,colour:'#0d2a45',amber})};
+ C.pick=k=>{want=k;sport=fleet[k]||null;cream.visible=!sport;for(const f of Object.values(fleet))f.root.visible=f===sport;C.model=sport?k:'cream';C.legs=sport?.legs;C.lift=sport?.lift||0;C.half=sport?.half||HALF;beam.position.y=sport?.lamp||.8;C.seat=sport?.seat||[-.36,-.345,-.36];C.eye=sport?.eye||[-.36,1.235,-.27]};
+ C.half=HALF;C.has=k=>k==='cream'||!!fleet[k];
+ pose();return C}

@@ -1,0 +1,7 @@
+.wrangler
+node_modules
+.dev.vars
+my-owner-code.txt
+account-id.txt
+.owner-secret.json
+.launch-report.json

@@ -1,0 +1,16 @@
+// A small remote control for a hidden Edge window: used to test the game and to record the video frame by frame.
+import {spawn,spawnSync} from 'node:child_process';
+import {existsSync,mkdirSync} from 'node:fs';
+const EXE=['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe','C:/Program Files/Google/Chrome/Application/chrome.exe'].find(existsSync);
+export async function open(url,{w=1280,h=720,port=9500,mobile=false,dpr=1}={}){const dir=`D:/Lucknow 3D/video/_work/profile${port}`;mkdirSync(dir,{recursive:true});
+ const p=spawn(EXE,['--headless=new',`--remote-debugging-port=${port}`,`--user-data-dir=${dir}`,`--window-size=${w},${h}`,'--use-angle=d3d11','--ignore-gpu-blocklist','--enable-gpu-rasterization','--hide-scrollbars','--mute-audio','--no-first-run','--no-default-browser-check','--disable-extensions','--autoplay-policy=no-user-gesture-required','about:blank'],{stdio:'ignore'});
+ let t;for(let i=0;i<40&&!t;i++){await new Promise(r=>setTimeout(r,250));try{t=(await(await fetch(`http://127.0.0.1:${port}/json`)).json()).find(x=>x.type==='page')}catch{}}
+ if(!t)throw Error('the hidden browser did not start');const ws=new WebSocket(t.webSocketDebuggerUrl);await new Promise((y,n)=>{ws.onopen=y;ws.onerror=n});let id=0;const wait=new Map(),errors=[];
+ ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id){const q=wait.get(m.id);wait.delete(m.id);m.error?q[1](Error(m.error.message)):q[0](m.result)}else if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.exception?.description||m.params.exceptionDetails.text);else if(m.method==='Runtime.consoleAPICalled'&&/error|warn/.test(m.params.type))errors.push(m.params.type+': '+m.params.args.map(a=>a.value??a.description??'').join(' ').slice(0,300))};
+ const send=(method,params={})=>new Promise((y,n)=>{const k=++id;wait.set(k,[y,n]);ws.send(JSON.stringify({id:k,method,params}))});
+ await send('Runtime.enable');await send('Page.enable');await send('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:dpr,mobile});if(mobile)await send('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:5});await send('Page.navigate',{url});
+ const js=async s=>{const r=await send('Runtime.evaluate',{expression:`(async()=>{${s}})()`,awaitPromise:true,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value};
+ return{send,js,errors,shot:async(q=92)=>Buffer.from((await send('Page.captureScreenshot',{format:'jpeg',quality:q,optimizeForSpeed:true})).data,'base64'),size:(w,h,mobile=false)=>send('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:1,mobile}),
+  close(){try{ws.close()}catch{}spawnSync('taskkill',['/PID',String(p.pid),'/T','/F'],{stdio:'ignore'})}}}
+// the page is ready to play
+export async function ready(b,place='ganj'){for(let i=0;i<60;i++){await new Promise(r=>setTimeout(r,500));if(await b.js('return !!window.__ganj?.live').catch(()=>0)){await b.js(`window.T=await import('./_t.js').catch(()=>null);await __ganj.start('${place}')`);return}if(b.errors.some(e=>/SyntaxError|TypeError|ReferenceError/.test(e)))break}throw Error('the game did not load: '+b.errors.slice(0,3).join(' | '))}

@@ -1,0 +1,11 @@
+{
+  "name": "lucknow-3d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "try": "wrangler dev --port 8787",
+    "login": "wrangler login",
+    "launch": "node launch.mjs"
+  },
+  "devDependencies": { "wrangler": "4.177.0" }
+}

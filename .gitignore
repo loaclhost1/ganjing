@@ -1,0 +1,17 @@
+# private
+.claude/
+server/.dev.vars
+server/my-owner-code.txt
+server/account-id.txt
+server/.owner-secret.json
+server/.launch-report.json
+*backup*.json
+# made again by the tools, or too big for here
+server/.wrangler/
+server/node_modules/
+__pycache__/
+tools/old/
+tools/_*
+video/_work/
+video/*.mp4
+game/_t.js
