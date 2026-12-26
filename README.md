@@ -51,6 +51,8 @@ The tunes in `game/music/` were written for this game (`tools/make_music.py`), s
 
 `video/Lucknow-3D-launch.mp4` is ready to post. To make it again after a change: start both servers, record with `node tools/record.mjs rec <shots>` (the shots are in `video/shots.js` and `video/shots2.js`; the ones in `shots2.js` need the server from `npm run try` with no saved stalls), make the tune with `python video/music.py 91`, and join them with `video/join.sh`.
 
+The night video is `video/Lucknow-3D-night.mp4` (72 seconds). Its shots are in `video/night.js`, its tune in `video/night_music.py`, and `video/join-night.sh` joins them. Record one group at a time: `node tools/record.mjs rec nopen,nlights 9500 http://localhost:8431/ night.js`; `lux`, `npizza`, `edit` and `pitch` need the server from `npm run try` and the files `shots2.js,night.js`.
+
 ## What is where
 
 - `game/index.html`, `game/main.js`: the page, controls, the start menu and the in-game menus
